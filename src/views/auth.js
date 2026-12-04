@@ -1,9 +1,11 @@
 import { h } from '../lib/ui.js';
-import { signIn, signUp, resetPassword, content } from '../lib/data.js';
+import { signIn, signUp, resetPassword, resendConfirm, content, linkError } from '../lib/data.js';
 import { decode, drawGrid, drawTrace } from '../lib/ekg.js';
 
 export default async function (root) {
   let mode = 'signin';
+  let savedEmail = '';
+  let notice = linkError ? { good: false, text: /expired|invalid/i.test(linkError) ? 'That email link has expired or was already used. Sign in, or choose “Forgot your password?” for a new link.' : linkError } : null;
   const art = h('div', { class: 'auth-art grid-paper' });
   const cv = h('canvas', { 'aria-hidden': 'true' });
   art.append(cv, h('div', { class: 'tagline' }, h('h1', {}, 'EKG Study'), h('p', {}, 'Practice for the NHA Certified EKG Technician exam with your class.')));
@@ -28,6 +30,10 @@ export default async function (root) {
     const err = h('div', { role: 'alert' });
     const email = h('input', { type: 'email', required: true, autocomplete: 'email', id: 'email' });
     const pw = h('input', { type: 'password', required: true, minlength: 8, autocomplete: mode === 'signup' ? 'new-password' : 'current-password', id: 'pw' });
+    const pw2 = h('input', { type: 'password', required: true, minlength: 8, autocomplete: 'new-password', id: 'pw2' });
+    const show = h('input', { type: 'checkbox' });
+    show.addEventListener('change', () => { pw.type = pw2.type = show.checked ? 'text' : 'password'; });
+    email.value = savedEmail;
     const name = h('input', { type: 'text', required: true, minlength: 2, maxlength: 24, autocomplete: 'nickname', id: 'nm' });
     const dayY = h('input', { type: 'radio', name: 'day', value: 'yellow', required: true });
     const dayB = h('input', { type: 'radio', name: 'day', value: 'blue', required: true });
@@ -40,6 +46,8 @@ export default async function (root) {
         h('div', { class: 'day-pick' }, h('label', { class: 'y' }, dayY, 'Yellow Day'), h('label', { class: 'b' }, dayB, 'Blue Day'))) : null,
       h('label', { class: 'field' }, 'Email', email),
       mode !== 'forgot' ? h('label', { class: 'field' }, 'Password', mode === 'signup' ? h('span', { class: 'hint' }, 'At least 8 characters.') : null, pw) : null,
+      mode === 'signup' ? h('label', { class: 'field' }, 'Type the password again', pw2) : null,
+      mode !== 'forgot' ? h('label', { class: 'show-pw' }, show, 'Show password') : null,
       err, submit,
       mode === 'signin' ? h('p', { class: 'auth-switch' }, h('button', { type: 'button', onclick: () => { mode = 'forgot'; render(); } }, 'Forgot your password?')) : null,
       h('p', { class: 'auth-switch' }, mode === 'signup' ? 'Already have an account? ' : mode === 'forgot' ? 'Remembered it? ' : 'New here? ',
@@ -54,18 +62,30 @@ export default async function (root) {
         if (!day) return fail('Choose Yellow Day or Blue Day.');
       }
       if (mode !== 'forgot' && pw.value.length < 8) return fail('Use a password with at least 8 characters.');
+      if (mode === 'signup' && pw.value !== pw2.value) return fail('The two passwords don’t match. Type them again.');
+      savedEmail = email.value.trim();
       submit.disabled = true;
       try {
         if (mode === 'signup') {
           const r = await signUp({ email: email.value.trim(), password: pw.value, displayName: name.value.trim(), classDay: day });
-          if (r.needsConfirm) { err.className = 'msg-good'; err.textContent = 'Check your email for a link to confirm your account, then sign in.'; mode = 'signin'; }
+          if (r.needsConfirm) { mode = 'signin'; notice = { good: true, text: 'Check your email for a link to confirm your account. The link signs you in. It can take a few minutes, so check spam too.' }; render(); }
         } else if (mode === 'forgot') {
-          await resetPassword(email.value.trim()); err.className = 'msg-good'; err.textContent = 'If that email has an account, a reset link is on its way.';
+          await resetPassword(email.value.trim()); mode = 'signin'; notice = { good: true, text: 'If that email has an account, a reset link is on its way. Open it on this device to choose a new password.' }; render();
         } else await signIn({ email: email.value.trim(), password: pw.value });
       } catch (x) {
-        fail(/Invalid login/i.test(x.message) ? 'That email and password don’t match an account.' : /already registered/i.test(x.message) ? 'That email already has an account. Sign in instead.' : x.message);
+        const m = x.message || '';
+        if (/not confirmed/i.test(m)) {
+          fail('Confirm your email first: open the link we sent you. ');
+          err.append(h('button', { type: 'button', class: 'linkish', onclick: async (ev) => { ev.target.disabled = true; try { await resendConfirm(email.value); err.className = 'msg-good'; err.textContent = 'Sent a new confirmation link. Check your inbox and spam.'; } catch (y) { fail(/rate|limit|seconds/i.test(y.message) ? 'Too many emails were sent just now. Wait a while, then try again.' : y.message); } } }, 'Send the link again'));
+        } else if (/Invalid login/i.test(m)) {
+          fail('That password doesn’t match this email. Check for typos and caps lock, or ');
+          err.append(h('button', { type: 'button', class: 'linkish', onclick: () => { savedEmail = email.value.trim(); mode = 'forgot'; render(); } }, 'reset your password'), '.');
+        } else if (/already registered/i.test(m)) fail('That email already has an account. Sign in instead.');
+        else if (/rate|limit|seconds/i.test(m)) fail('Too many tries or emails just now. Wait a few minutes, then try again.');
+        else fail(m);
       } finally { submit.disabled = false; }
     });
+    if (notice) { err.className = notice.good ? 'msg-good' : 'msg-error'; err.textContent = notice.text; notice = null; }
     formWrap.replaceChildren(form);
   }
   render();

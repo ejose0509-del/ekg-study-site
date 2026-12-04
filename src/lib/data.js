@@ -3,6 +3,8 @@
 import { createClient } from '@supabase/supabase-js';
 import { SUPABASE_URL, SUPABASE_ANON_KEY } from '../config.js';
 
+// read the email-link hash before supabase-js consumes it
+const firstHash = location.hash;
 export const DEMO = SUPABASE_URL.includes('YOUR-PROJECT') || SUPABASE_ANON_KEY.includes('YOUR-ANON');
 export const supabase = DEMO ? null : createClient(SUPABASE_URL, SUPABASE_ANON_KEY, { auth: { persistSession: true, autoRefreshToken: true } });
 
@@ -12,6 +14,11 @@ const LS = {
 };
 
 let profile = null;
+let recovery = false;
+export const inRecovery = () => recovery;
+export const endRecovery = () => { recovery = false; };
+// Errors Supabase puts in the URL after an email link (expired, already used, ...)
+export const linkError = (() => { const q = new URLSearchParams(firstHash.replace(/^#\/?/, '')); return q.get('error_description'); })();
 const listeners = new Set();
 export const onAuth = (fn) => { listeners.add(fn); return () => listeners.delete(fn); };
 const emit = () => listeners.forEach((fn) => fn(profile));
@@ -26,11 +33,15 @@ async function loadProfile(userId) {
 export async function initAuth() {
   if (DEMO) { profile = LS.get('demo.profile', null); emit(); return profile; }
   const { data } = await supabase.auth.getSession();
+  if (/type=recovery/.test(firstHash)) recovery = true;
   if (data.session) profile = await loadProfile(data.session.user.id).catch(() => null);
-  supabase.auth.onAuthStateChange(async (_evt, session) => {
-    profile = session ? await loadProfile(session.user.id).catch(() => null) : null;
-    emit();
+  supabase.auth.onAuthStateChange((evt, session) => {
+    if (evt === 'PASSWORD_RECOVERY') recovery = true;
+    // load the profile outside the auth callback (supabase-js recommends not awaiting inside it)
+    setTimeout(async () => { profile = session ? await loadProfile(session.user.id).catch(() => null) : null; emit(); }, 0);
   });
+  // after an email link, the tokens live in the URL hash: tidy it so the router sees a normal page
+  if (/access_token|error_description|type=recovery|type=signup/.test(firstHash)) history.replaceState(null, '', location.pathname + (recovery ? '#/reset' : '#/'));
   emit();
   return profile;
 }
@@ -42,22 +53,27 @@ export async function signUp({ email, password, displayName, classDay }) {
   }
   const redirect = location.origin + location.pathname;
   const { data, error } = await supabase.auth.signUp({
-    email, password,
+    email: email.trim().toLowerCase(), password,
     options: { data: { display_name: displayName, class_day: classDay }, emailRedirectTo: redirect },
   });
   if (error) throw error;
   return { needsConfirm: !data.session };
 }
 
+export async function resendConfirm(email) {
+  const { error } = await supabase.auth.resend({ type: 'signup', email: email.trim().toLowerCase(), options: { emailRedirectTo: location.origin + location.pathname } });
+  if (error) throw error;
+}
+
 export async function signIn({ email, password }) {
   if (DEMO) { profile = LS.get('demo.profile', null) || { id: 'demo', display_name: email.split('@')[0], class_day: 'yellow' }; LS.set('demo.profile', profile); emit(); return; }
-  const { error } = await supabase.auth.signInWithPassword({ email, password });
+  const { error } = await supabase.auth.signInWithPassword({ email: email.trim().toLowerCase(), password });
   if (error) throw error;
 }
 
 export async function resetPassword(email) {
   if (DEMO) return;
-  const { error } = await supabase.auth.resetPasswordForEmail(email, { redirectTo: location.origin + location.pathname + '#/reset' });
+  const { error } = await supabase.auth.resetPasswordForEmail(email.trim().toLowerCase(), { redirectTo: location.origin + location.pathname });
   if (error) throw error;
 }
 
@@ -65,6 +81,7 @@ export async function updatePassword(password) {
   if (DEMO) return;
   const { error } = await supabase.auth.updateUser({ password });
   if (error) throw error;
+  recovery = false;
 }
 
 export async function updateDay(classDay) {

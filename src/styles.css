@@ -226,3 +226,7 @@ table.board td.pts { text-align: right; font-weight: 800; font-variant-numeric: 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .001ms !important; transition-duration: .001ms !important; }
 }
+
+.show-pw{display:flex;align-items:center;gap:8px;font-size:.95rem;cursor:pointer}
+.show-pw input{width:18px;height:18px;accent-color:var(--ink,#1d2742)}
+.linkish{background:none;border:0;padding:0;font:inherit;color:inherit;text-decoration:underline;cursor:pointer;font-weight:700}

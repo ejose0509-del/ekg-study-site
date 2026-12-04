@@ -1,5 +1,5 @@
 import './styles.css';
-import { initAuth, onAuth, me, signOut, DEMO } from './lib/data.js';
+import { initAuth, onAuth, me, signOut, DEMO, inRecovery } from './lib/data.js';
 import { h, icons, logo, dayBadge } from './lib/ui.js';
 
 const routes = {
@@ -38,16 +38,18 @@ function shell(route) {
   return { root: h('div', { class: 'shell' }, rail, h('div', {}, main, tabbar)), main };
 }
 
+let gen = 0;
 async function render() {
+  const my = ++gen;
   if (cleanup) { try { cleanup(); } catch { /* ignore */ } cleanup = null; }
   const route = current();
   app.replaceChildren();
-  if (route === 'reset') { const v = await routes.reset(); cleanup = await v.default(app) || null; return; }
-  if (!me()) { const v = await import('./views/auth.js'); cleanup = await v.default(app) || null; return; }
+  if (route === 'reset' || inRecovery()) { const v = await routes.reset(); if (my !== gen) return; cleanup = await v.default(app) || null; return; }
+  if (!me()) { const v = await import('./views/auth.js'); if (my !== gen) return; cleanup = await v.default(app) || null; return; }
   const { root, main } = shell(route);
   app.append(root);
   const load = routes[route] || routes[''];
-  try { const v = await load(); cleanup = await v.default(main) || null; }
+  try { const v = await load(); if (my !== gen) return; cleanup = await v.default(main) || null; }
   catch (err) { console.error(err); main.append(h('div', { class: 'page' }, h('div', { class: 'msg-error' }, `This page didn't load: ${err.message}. Refresh to try again.`))); }
   main.focus?.();
 }
