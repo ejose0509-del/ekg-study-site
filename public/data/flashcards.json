@@ -1,0 +1,1707 @@
+{
+ "version": 1,
+ "source": "Written for this site, aligned to the NHA CET test plan domains and your class transcripts.",
+ "cards": [
+  {
+   "id": "c001",
+   "deck": "Heart & Conduction",
+   "front": "Normal pacemaker of the heart",
+   "back": "SA (sinoatrial) node, in the upper right atrium. Intrinsic rate 60-100 bpm.",
+   "tags": [
+    "anatomy"
+   ]
+  },
+  {
+   "id": "c002",
+   "deck": "Heart & Conduction",
+   "front": "Intrinsic rate of the AV junction",
+   "back": "40-60 bpm.",
+   "tags": [
+    "anatomy"
+   ]
+  },
+  {
+   "id": "c003",
+   "deck": "Heart & Conduction",
+   "front": "Intrinsic rate of the ventricles (Purkinje fibers)",
+   "back": "20-40 bpm.",
+   "tags": [
+    "anatomy"
+   ]
+  },
+  {
+   "id": "c004",
+   "deck": "Heart & Conduction",
+   "front": "Order of the conduction pathway",
+   "back": "SA node → internodal pathways → AV node → bundle of His → right and left bundle branches → Purkinje fibers.",
+   "tags": [
+    "anatomy"
+   ]
+  },
+  {
+   "id": "c005",
+   "deck": "Heart & Conduction",
+   "front": "Why does the AV node delay the impulse?",
+   "back": "So the atria can finish contracting and fill the ventricles before the ventricles contract (the 'atrial kick').",
+   "tags": [
+    "anatomy"
+   ]
+  },
+  {
+   "id": "c006",
+   "deck": "Heart & Conduction",
+   "front": "Depolarization vs. repolarization",
+   "back": "Depolarization = electrical activation (leads to contraction). Repolarization = electrical recovery (cells reset).",
+   "tags": [
+    "anatomy"
+   ]
+  },
+  {
+   "id": "c007",
+   "deck": "Heart & Conduction",
+   "front": "Which waveform shows atrial depolarization?",
+   "back": "P wave.",
+   "tags": [
+    "anatomy"
+   ]
+  },
+  {
+   "id": "c008",
+   "deck": "Heart & Conduction",
+   "front": "Which waveform shows ventricular depolarization?",
+   "back": "QRS complex.",
+   "tags": [
+    "anatomy"
+   ]
+  },
+  {
+   "id": "c009",
+   "deck": "Heart & Conduction",
+   "front": "Which waveform shows ventricular repolarization?",
+   "back": "T wave.",
+   "tags": [
+    "anatomy"
+   ]
+  },
+  {
+   "id": "c010",
+   "deck": "Heart & Conduction",
+   "front": "Why can't you see atrial repolarization on the EKG?",
+   "back": "It happens during the QRS complex and is hidden by it.",
+   "tags": [
+    "anatomy"
+   ]
+  },
+  {
+   "id": "c011",
+   "deck": "Heart & Conduction",
+   "front": "The four chambers of the heart",
+   "back": "Right atrium, right ventricle, left atrium, left ventricle.",
+   "tags": [
+    "anatomy"
+   ]
+  },
+  {
+   "id": "c012",
+   "deck": "Heart & Conduction",
+   "front": "The two atrioventricular (AV) valves",
+   "back": "Tricuspid (right side) and mitral/bicuspid (left side).",
+   "tags": [
+    "anatomy"
+   ]
+  },
+  {
+   "id": "c013",
+   "deck": "Heart & Conduction",
+   "front": "The two semilunar valves",
+   "back": "Pulmonic (right ventricle → pulmonary artery) and aortic (left ventricle → aorta).",
+   "tags": [
+    "anatomy"
+   ]
+  },
+  {
+   "id": "c014",
+   "deck": "Heart & Conduction",
+   "front": "Path of blood through the heart",
+   "back": "Vena cavae → right atrium → tricuspid → right ventricle → pulmonic valve → pulmonary arteries → lungs → pulmonary veins → left atrium → mitral → left ventricle → aortic valve → aorta.",
+   "tags": [
+    "anatomy"
+   ]
+  },
+  {
+   "id": "c015",
+   "deck": "Heart & Conduction",
+   "front": "Which chamber has the thickest wall, and why?",
+   "back": "The left ventricle. It pumps blood to the whole body against the highest pressure.",
+   "tags": [
+    "anatomy"
+   ]
+  },
+  {
+   "id": "c016",
+   "deck": "Heart & Conduction",
+   "front": "Coronary arteries",
+   "back": "They supply the heart muscle itself with oxygenated blood. Main branches: right coronary artery and left main (which splits into the LAD and circumflex).",
+   "tags": [
+    "anatomy"
+   ]
+  },
+  {
+   "id": "c017",
+   "deck": "Heart & Conduction",
+   "front": "Systole vs. diastole",
+   "back": "Systole = contraction phase. Diastole = relaxation and filling phase.",
+   "tags": [
+    "anatomy"
+   ]
+  },
+  {
+   "id": "c018",
+   "deck": "Heart & Conduction",
+   "front": "Cardiac output",
+   "back": "Heart rate × stroke volume: the amount of blood the heart pumps per minute.",
+   "tags": [
+    "anatomy"
+   ]
+  },
+  {
+   "id": "c019",
+   "deck": "Heart & Conduction",
+   "front": "Automaticity",
+   "back": "The ability of cardiac pacemaker cells to start an impulse on their own.",
+   "tags": [
+    "anatomy"
+   ]
+  },
+  {
+   "id": "c020",
+   "deck": "Heart & Conduction",
+   "front": "Ectopic beat",
+   "back": "A beat that starts somewhere other than the SA node.",
+   "tags": [
+    "anatomy"
+   ]
+  },
+  {
+   "id": "c021",
+   "deck": "Waveforms & Measurement",
+   "front": "Standard EKG paper speed",
+   "back": "25 mm/second.",
+   "tags": [
+    "measure"
+   ]
+  },
+  {
+   "id": "c022",
+   "deck": "Waveforms & Measurement",
+   "front": "One small box (horizontal) equals...",
+   "back": "0.04 seconds (1 mm).",
+   "tags": [
+    "measure"
+   ]
+  },
+  {
+   "id": "c023",
+   "deck": "Waveforms & Measurement",
+   "front": "One large box (horizontal) equals...",
+   "back": "0.20 seconds (5 small boxes, 5 mm).",
+   "tags": [
+    "measure"
+   ]
+  },
+  {
+   "id": "c024",
+   "deck": "Waveforms & Measurement",
+   "front": "How many large boxes equal 1 second?",
+   "back": "5 large boxes.",
+   "tags": [
+    "measure"
+   ]
+  },
+  {
+   "id": "c025",
+   "deck": "Waveforms & Measurement",
+   "front": "Standard calibration (gain)",
+   "back": "10 mm = 1 mV. The calibration mark is 2 large boxes tall.",
+   "tags": [
+    "measure"
+   ]
+  },
+  {
+   "id": "c026",
+   "deck": "Waveforms & Measurement",
+   "front": "One small box (vertical) equals...",
+   "back": "0.1 mV (1 mm).",
+   "tags": [
+    "measure"
+   ]
+  },
+  {
+   "id": "c027",
+   "deck": "Waveforms & Measurement",
+   "front": "Normal PR interval",
+   "back": "0.12-0.20 seconds (3-5 small boxes).",
+   "tags": [
+    "measure"
+   ]
+  },
+  {
+   "id": "c028",
+   "deck": "Waveforms & Measurement",
+   "front": "Normal QRS duration",
+   "back": "0.06-0.10 seconds. 0.12 s or more is wide.",
+   "tags": [
+    "measure"
+   ]
+  },
+  {
+   "id": "c029",
+   "deck": "Waveforms & Measurement",
+   "front": "What the PR interval measures",
+   "back": "Time from the start of atrial depolarization to the start of ventricular depolarization (includes the AV node delay).",
+   "tags": [
+    "measure"
+   ]
+  },
+  {
+   "id": "c030",
+   "deck": "Waveforms & Measurement",
+   "front": "Where the PR interval is measured",
+   "back": "From the beginning of the P wave to the beginning of the QRS complex.",
+   "tags": [
+    "measure"
+   ]
+  },
+  {
+   "id": "c031",
+   "deck": "Waveforms & Measurement",
+   "front": "Where the QT interval is measured",
+   "back": "From the beginning of the QRS complex to the end of the T wave.",
+   "tags": [
+    "measure"
+   ]
+  },
+  {
+   "id": "c032",
+   "deck": "Waveforms & Measurement",
+   "front": "QT interval and heart rate",
+   "back": "QT shortens as heart rate rises, so it is corrected for rate (QTc). A QTc above about 0.45 s (men) or 0.46 s (women) is generally considered prolonged.",
+   "tags": [
+    "measure"
+   ]
+  },
+  {
+   "id": "c033",
+   "deck": "Waveforms & Measurement",
+   "front": "ST segment",
+   "back": "The flat line from the end of the QRS (J point) to the start of the T wave. Normally on the baseline (isoelectric).",
+   "tags": [
+    "measure"
+   ]
+  },
+  {
+   "id": "c034",
+   "deck": "Waveforms & Measurement",
+   "front": "J point",
+   "back": "The point where the QRS complex ends and the ST segment begins.",
+   "tags": [
+    "measure"
+   ]
+  },
+  {
+   "id": "c035",
+   "deck": "Waveforms & Measurement",
+   "front": "Isoelectric line",
+   "back": "The flat baseline, where there is no net electrical activity.",
+   "tags": [
+    "measure"
+   ]
+  },
+  {
+   "id": "c036",
+   "deck": "Waveforms & Measurement",
+   "front": "U wave",
+   "back": "A small wave sometimes seen after the T wave. Prominent U waves can suggest low potassium (hypokalemia).",
+   "tags": [
+    "measure"
+   ]
+  },
+  {
+   "id": "c037",
+   "deck": "Waveforms & Measurement",
+   "front": "Q wave",
+   "back": "The first negative (downward) deflection of the QRS, before the R wave.",
+   "tags": [
+    "measure"
+   ]
+  },
+  {
+   "id": "c038",
+   "deck": "Waveforms & Measurement",
+   "front": "R wave",
+   "back": "The first positive (upward) deflection of the QRS.",
+   "tags": [
+    "measure"
+   ]
+  },
+  {
+   "id": "c039",
+   "deck": "Waveforms & Measurement",
+   "front": "S wave",
+   "back": "The negative deflection that follows the R wave.",
+   "tags": [
+    "measure"
+   ]
+  },
+  {
+   "id": "c040",
+   "deck": "Waveforms & Measurement",
+   "front": "R-R interval",
+   "back": "The distance between two consecutive R waves. Used to judge regularity and calculate rate.",
+   "tags": [
+    "measure"
+   ]
+  },
+  {
+   "id": "c041",
+   "deck": "Waveforms & Measurement",
+   "front": "1500 method for heart rate",
+   "back": "1500 ÷ number of small boxes between two R waves. Most accurate for regular rhythms.",
+   "tags": [
+    "measure"
+   ]
+  },
+  {
+   "id": "c042",
+   "deck": "Waveforms & Measurement",
+   "front": "300 (sequence) method for heart rate",
+   "back": "Count large boxes between R waves: 300, 150, 100, 75, 60, 50. Quick estimate for regular rhythms.",
+   "tags": [
+    "measure"
+   ]
+  },
+  {
+   "id": "c043",
+   "deck": "Waveforms & Measurement",
+   "front": "6-second method for heart rate",
+   "back": "Count QRS complexes in a 6-second strip and multiply by 10. Best for irregular rhythms.",
+   "tags": [
+    "measure"
+   ]
+  },
+  {
+   "id": "c044",
+   "deck": "Waveforms & Measurement",
+   "front": "How many large boxes are in a 6-second strip?",
+   "back": "30 large boxes.",
+   "tags": [
+    "measure"
+   ]
+  },
+  {
+   "id": "c045",
+   "deck": "Waveforms & Measurement",
+   "front": "Regular vs. irregular rhythm",
+   "back": "Regular: R-R intervals are equal (within about 1-2 small boxes). Irregular: R-R intervals vary.",
+   "tags": [
+    "measure"
+   ]
+  },
+  {
+   "id": "c046",
+   "deck": "Waveforms & Measurement",
+   "front": "The 5 steps for analyzing a rhythm strip",
+   "back": "1) Rate  2) Regularity (rhythm)  3) P waves  4) PR interval  5) QRS duration.",
+   "tags": [
+    "measure"
+   ]
+  },
+  {
+   "id": "c047",
+   "deck": "Waveforms & Measurement",
+   "front": "Maximum heart rate formula",
+   "back": "220 − age.",
+   "tags": [
+    "measure"
+   ]
+  },
+  {
+   "id": "c048",
+   "deck": "Waveforms & Measurement",
+   "front": "Target heart rate (for a stress test)",
+   "back": "(220 − age) × target percentage. For example, at 85%: (220 − 50) × 0.85 = 144.5 for a 50-year-old.",
+   "tags": [
+    "measure"
+   ]
+  },
+  {
+   "id": "c049",
+   "deck": "Leads & Placement",
+   "front": "How many electrodes and how many leads in a 12-lead EKG?",
+   "back": "10 electrodes produce 12 leads (views).",
+   "tags": [
+    "leads"
+   ]
+  },
+  {
+   "id": "c050",
+   "deck": "Leads & Placement",
+   "front": "The 6 limb leads",
+   "back": "I, II, III, aVR, aVL, aVF.",
+   "tags": [
+    "leads"
+   ]
+  },
+  {
+   "id": "c051",
+   "deck": "Leads & Placement",
+   "front": "The 6 chest (precordial) leads",
+   "back": "V1, V2, V3, V4, V5, V6.",
+   "tags": [
+    "leads"
+   ]
+  },
+  {
+   "id": "c052",
+   "deck": "Leads & Placement",
+   "front": "Bipolar limb leads",
+   "back": "I, II and III. Each one compares two electrodes.",
+   "tags": [
+    "leads"
+   ]
+  },
+  {
+   "id": "c053",
+   "deck": "Leads & Placement",
+   "front": "Augmented (unipolar) limb leads",
+   "back": "aVR, aVL, aVF.",
+   "tags": [
+    "leads"
+   ]
+  },
+  {
+   "id": "c054",
+   "deck": "Leads & Placement",
+   "front": "Lead I measures between...",
+   "back": "RA (−) and LA (+).",
+   "tags": [
+    "leads"
+   ]
+  },
+  {
+   "id": "c055",
+   "deck": "Leads & Placement",
+   "front": "Lead II measures between...",
+   "back": "RA (−) and LL (+). Most often used for rhythm strips.",
+   "tags": [
+    "leads"
+   ]
+  },
+  {
+   "id": "c056",
+   "deck": "Leads & Placement",
+   "front": "Lead III measures between...",
+   "back": "LA (−) and LL (+).",
+   "tags": [
+    "leads"
+   ]
+  },
+  {
+   "id": "c057",
+   "deck": "Leads & Placement",
+   "front": "Purpose of the right leg (RL) electrode",
+   "back": "Ground (reference). It does not form any lead.",
+   "tags": [
+    "leads"
+   ]
+  },
+  {
+   "id": "c058",
+   "deck": "Leads & Placement",
+   "front": "Einthoven's triangle",
+   "back": "The triangle formed by leads I, II and III around the heart.",
+   "tags": [
+    "leads"
+   ]
+  },
+  {
+   "id": "c059",
+   "deck": "Leads & Placement",
+   "front": "Inferior leads",
+   "back": "II, III, aVF.",
+   "tags": [
+    "leads"
+   ]
+  },
+  {
+   "id": "c060",
+   "deck": "Leads & Placement",
+   "front": "Lateral leads",
+   "back": "I, aVL, V5, V6.",
+   "tags": [
+    "leads"
+   ]
+  },
+  {
+   "id": "c061",
+   "deck": "Leads & Placement",
+   "front": "Septal leads",
+   "back": "V1, V2.",
+   "tags": [
+    "leads"
+   ]
+  },
+  {
+   "id": "c062",
+   "deck": "Leads & Placement",
+   "front": "Anterior leads",
+   "back": "V3, V4.",
+   "tags": [
+    "leads"
+   ]
+  },
+  {
+   "id": "c063",
+   "deck": "Leads & Placement",
+   "front": "V1 placement",
+   "back": "4th intercostal space, right sternal border.",
+   "tags": [
+    "leads"
+   ]
+  },
+  {
+   "id": "c064",
+   "deck": "Leads & Placement",
+   "front": "V2 placement",
+   "back": "4th intercostal space, left sternal border.",
+   "tags": [
+    "leads"
+   ]
+  },
+  {
+   "id": "c065",
+   "deck": "Leads & Placement",
+   "front": "V3 placement",
+   "back": "Midway between V2 and V4.",
+   "tags": [
+    "leads"
+   ]
+  },
+  {
+   "id": "c066",
+   "deck": "Leads & Placement",
+   "front": "V4 placement",
+   "back": "5th intercostal space, left midclavicular line.",
+   "tags": [
+    "leads"
+   ]
+  },
+  {
+   "id": "c067",
+   "deck": "Leads & Placement",
+   "front": "V5 placement",
+   "back": "Left anterior axillary line, same horizontal level as V4.",
+   "tags": [
+    "leads"
+   ]
+  },
+  {
+   "id": "c068",
+   "deck": "Leads & Placement",
+   "front": "V6 placement",
+   "back": "Left midaxillary line, same horizontal level as V4 and V5.",
+   "tags": [
+    "leads"
+   ]
+  },
+  {
+   "id": "c069",
+   "deck": "Leads & Placement",
+   "front": "Correct order for placing chest leads",
+   "back": "V1, V2, V4, then V3 (between V2 and V4), then V5 and V6.",
+   "tags": [
+    "leads"
+   ]
+  },
+  {
+   "id": "c070",
+   "deck": "Leads & Placement",
+   "front": "How to find the 2nd intercostal space",
+   "back": "Find the angle of Louis (sternal angle). The 2nd rib attaches there, and the space just below it is the 2nd intercostal space.",
+   "tags": [
+    "leads"
+   ]
+  },
+  {
+   "id": "c071",
+   "deck": "Leads & Placement",
+   "front": "Angle of Louis",
+   "back": "The bony ridge where the manubrium joins the body of the sternum, at the level of the 2nd rib.",
+   "tags": [
+    "leads"
+   ]
+  },
+  {
+   "id": "c072",
+   "deck": "Leads & Placement",
+   "front": "Limb lead placement for a standard resting 12-lead",
+   "back": "On the limbs: arms (forearms or wrists) and legs (lower legs or ankles), on fleshy areas, away from bone, placed symmetrically.",
+   "tags": [
+    "leads"
+   ]
+  },
+  {
+   "id": "c073",
+   "deck": "Leads & Placement",
+   "front": "AHA (US) limb lead colors",
+   "back": "RA white, LA black, RL green, LL red. Memory aid: 'white on right, smoke over fire' (black above red on the left).",
+   "tags": [
+    "leads"
+   ]
+  },
+  {
+   "id": "c074",
+   "deck": "Leads & Placement",
+   "front": "AHA (US) chest lead colors",
+   "back": "V1 red, V2 yellow, V3 green, V4 blue, V5 orange, V6 purple.",
+   "tags": [
+    "leads"
+   ]
+  },
+  {
+   "id": "c075",
+   "deck": "Leads & Placement",
+   "front": "IEC (international) limb lead colors",
+   "back": "RA red, LA yellow, RL black, LL green.",
+   "tags": [
+    "leads"
+   ]
+  },
+  {
+   "id": "c076",
+   "deck": "Leads & Placement",
+   "front": "Right-sided EKG",
+   "back": "Chest leads are mirrored onto the right chest (V1R-V6R). Used for suspected right ventricular infarction and for dextrocardia.",
+   "tags": [
+    "leads"
+   ]
+  },
+  {
+   "id": "c077",
+   "deck": "Leads & Placement",
+   "front": "V4R placement",
+   "back": "5th intercostal space, right midclavicular line.",
+   "tags": [
+    "leads"
+   ]
+  },
+  {
+   "id": "c078",
+   "deck": "Leads & Placement",
+   "front": "Posterior EKG leads",
+   "back": "V7 left posterior axillary line, V8 at the tip of the left scapula (midscapular line), V9 left paraspinal area. All at the same horizontal level as V6.",
+   "tags": [
+    "leads"
+   ]
+  },
+  {
+   "id": "c079",
+   "deck": "Leads & Placement",
+   "front": "Dextrocardia",
+   "back": "The heart sits on the right side of the chest. Use right-sided lead placement and reverse the arm leads.",
+   "tags": [
+    "leads"
+   ]
+  },
+  {
+   "id": "c080",
+   "deck": "Leads & Placement",
+   "front": "Amputee or cast on a limb",
+   "back": "Place the electrode on the remaining part of the limb (or the torso). Move the matching electrode on the other limb to the same level to keep them symmetrical.",
+   "tags": [
+    "leads"
+   ]
+  },
+  {
+   "id": "c081",
+   "deck": "Leads & Placement",
+   "front": "Stress test and telemetry limb electrode placement",
+   "back": "Limb electrodes move to the torso: arm electrodes just below the clavicles, leg electrodes on the lower abdomen or lower ribs. This reduces motion artifact.",
+   "tags": [
+    "leads"
+   ]
+  },
+  {
+   "id": "c082",
+   "deck": "Leads & Placement",
+   "front": "3-lead telemetry placement",
+   "back": "RA (white) below the right clavicle, LA (black) below the left clavicle, LL (red) on the lower left abdomen or rib cage.",
+   "tags": [
+    "leads"
+   ]
+  },
+  {
+   "id": "c083",
+   "deck": "Leads & Placement",
+   "front": "5-lead telemetry adds...",
+   "back": "RL (green) on the lower right abdomen and a chest lead (brown), usually in the V1 position.",
+   "tags": [
+    "leads"
+   ]
+  },
+  {
+   "id": "c084",
+   "deck": "Leads & Placement",
+   "front": "Common lead reversal to recognize",
+   "back": "Arm lead reversal (RA and LA swapped): lead I becomes inverted (negative P, QRS and T in lead I).",
+   "tags": [
+    "leads"
+   ]
+  },
+  {
+   "id": "c085",
+   "deck": "Leads & Placement",
+   "front": "Placing electrodes on a female patient",
+   "back": "Place V4-V6 under the breast tissue, at the correct anatomical landmarks, not on top of the breast.",
+   "tags": [
+    "leads"
+   ]
+  },
+  {
+   "id": "c086",
+   "deck": "Leads & Placement",
+   "front": "Pediatric EKG",
+   "back": "Use smaller electrodes. Children normally have faster heart rates, and right-sided leads such as V4R are often added.",
+   "tags": [
+    "leads"
+   ]
+  },
+  {
+   "id": "c087",
+   "deck": "Patient Prep & Artifacts",
+   "front": "Skin preparation for electrodes",
+   "back": "Clean with soap and water or alcohol and let it dry. Lightly abrade if needed. Remove lotion and oils.",
+   "tags": [
+    "prep"
+   ]
+  },
+  {
+   "id": "c088",
+   "deck": "Patient Prep & Artifacts",
+   "front": "Excess chest hair",
+   "back": "Clip the hair rather than shaving it. Shaving can cause small cuts and irritation.",
+   "tags": [
+    "prep"
+   ]
+  },
+  {
+   "id": "c089",
+   "deck": "Patient Prep & Artifacts",
+   "front": "Patient position for a resting 12-lead EKG",
+   "back": "Supine (lying on the back), relaxed, arms at the sides, legs uncrossed. Semi-Fowler's if the patient can't lie flat.",
+   "tags": [
+    "prep"
+   ]
+  },
+  {
+   "id": "c090",
+   "deck": "Patient Prep & Artifacts",
+   "front": "Somatic tremor artifact",
+   "back": "Jittery, irregular baseline caused by patient movement, shivering or muscle tension. Fix: keep the patient warm, relaxed and supported.",
+   "tags": [
+    "prep"
+   ]
+  },
+  {
+   "id": "c091",
+   "deck": "Patient Prep & Artifacts",
+   "front": "60-cycle (AC) interference",
+   "back": "Thick, regular, fuzzy baseline caused by nearby electrical equipment. Fix: unplug nearby devices, check grounding, keep cables untangled.",
+   "tags": [
+    "prep"
+   ]
+  },
+  {
+   "id": "c092",
+   "deck": "Patient Prep & Artifacts",
+   "front": "Wandering baseline",
+   "back": "The baseline drifts up and down, often from breathing, loose electrodes, or lotion or sweat on the skin. Fix: re-prep the skin, secure the electrodes, have the patient breathe normally.",
+   "tags": [
+    "prep"
+   ]
+  },
+  {
+   "id": "c093",
+   "deck": "Patient Prep & Artifacts",
+   "front": "Interrupted baseline",
+   "back": "Gaps or a flat line caused by a broken lead wire or a detached electrode. Fix: check and replace the wire or electrode.",
+   "tags": [
+    "prep"
+   ]
+  },
+  {
+   "id": "c094",
+   "deck": "Patient Prep & Artifacts",
+   "front": "Patient education before a 12-lead EKG",
+   "back": "Explain the procedure: it's painless, there are no electrical shocks, and they should lie still and breathe normally.",
+   "tags": [
+    "prep"
+   ]
+  },
+  {
+   "id": "c095",
+   "deck": "Patient Prep & Artifacts",
+   "front": "Holter monitor",
+   "back": "Portable monitor that records continuously, usually for 24-48 hours, during normal daily activity.",
+   "tags": [
+    "prep"
+   ]
+  },
+  {
+   "id": "c096",
+   "deck": "Patient Prep & Artifacts",
+   "front": "Holter monitor patient instructions",
+   "back": "Keep a diary of activities and symptoms. Don't bathe, shower or swim unless told otherwise. Avoid electric blankets and magnets. Continue normal activities.",
+   "tags": [
+    "prep"
+   ]
+  },
+  {
+   "id": "c097",
+   "deck": "Patient Prep & Artifacts",
+   "front": "Event monitor",
+   "back": "Worn for longer periods. The patient activates it to record when symptoms occur.",
+   "tags": [
+    "prep"
+   ]
+  },
+  {
+   "id": "c098",
+   "deck": "Patient Prep & Artifacts",
+   "front": "Cardiac stress test",
+   "back": "An EKG recorded while heart workload increases (treadmill or medication) to check for ischemia.",
+   "tags": [
+    "prep"
+   ]
+  },
+  {
+   "id": "c099",
+   "deck": "Patient Prep & Artifacts",
+   "front": "Bruce protocol",
+   "back": "The most common treadmill stress test protocol. Speed and incline increase every 3 minutes.",
+   "tags": [
+    "prep"
+   ]
+  },
+  {
+   "id": "c100",
+   "deck": "Patient Prep & Artifacts",
+   "front": "Pharmacologic stress test",
+   "back": "Uses medication instead of exercise for patients who can't exercise.",
+   "tags": [
+    "prep"
+   ]
+  },
+  {
+   "id": "c101",
+   "deck": "Patient Prep & Artifacts",
+   "front": "Reasons to stop a stress test",
+   "back": "Chest pain, severe shortness of breath, dizziness, a significant drop in blood pressure, dangerous arrhythmias, or the patient asks to stop.",
+   "tags": [
+    "prep"
+   ]
+  },
+  {
+   "id": "c102",
+   "deck": "Patient Prep & Artifacts",
+   "front": "Mounting an EKG",
+   "back": "Label the tracing with patient information. Make sure the leads are in the correct order and the recording is complete before giving it to the provider.",
+   "tags": [
+    "prep"
+   ]
+  },
+  {
+   "id": "c103",
+   "deck": "Patient Prep & Artifacts",
+   "front": "Calibration check",
+   "back": "Confirm the standard calibration mark (10 mm tall) appears at the start of the tracing.",
+   "tags": [
+    "prep"
+   ]
+  },
+  {
+   "id": "c104",
+   "deck": "Rhythms",
+   "front": "Normal sinus rhythm (NSR)",
+   "back": "Rate 60-100, regular, upright P before every QRS, PR 0.12-0.20 s, QRS < 0.12 s.",
+   "tags": [
+    "rhythm"
+   ]
+  },
+  {
+   "id": "c105",
+   "deck": "Rhythms",
+   "front": "Sinus bradycardia",
+   "back": "Sinus rhythm with a rate below 60.",
+   "tags": [
+    "rhythm"
+   ]
+  },
+  {
+   "id": "c106",
+   "deck": "Rhythms",
+   "front": "Sinus tachycardia",
+   "back": "Sinus rhythm with a rate above 100.",
+   "tags": [
+    "rhythm"
+   ]
+  },
+  {
+   "id": "c107",
+   "deck": "Rhythms",
+   "front": "Sinus arrhythmia",
+   "back": "Sinus rhythm whose rate varies with breathing (speeds up with inhalation). Common and normal in young people.",
+   "tags": [
+    "rhythm"
+   ]
+  },
+  {
+   "id": "c108",
+   "deck": "Rhythms",
+   "front": "Premature atrial contraction (PAC)",
+   "back": "An early beat with an abnormal-looking P wave, followed by a normal QRS.",
+   "tags": [
+    "rhythm"
+   ]
+  },
+  {
+   "id": "c109",
+   "deck": "Rhythms",
+   "front": "Atrial flutter",
+   "back": "Sawtooth 'flutter waves' (atrial rate about 250-350). The ventricular rate depends on the conduction ratio (for example 2:1 or 4:1).",
+   "tags": [
+    "rhythm"
+   ]
+  },
+  {
+   "id": "c110",
+   "deck": "Rhythms",
+   "front": "Atrial fibrillation",
+   "back": "Irregularly irregular rhythm with no identifiable P waves (fibrillatory baseline). Atrial activity is about 350-600 per minute.",
+   "tags": [
+    "rhythm"
+   ]
+  },
+  {
+   "id": "c111",
+   "deck": "Rhythms",
+   "front": "Supraventricular tachycardia (SVT)",
+   "back": "A fast, regular narrow-QRS rhythm, usually 150-250 bpm. P waves are often hidden.",
+   "tags": [
+    "rhythm"
+   ]
+  },
+  {
+   "id": "c112",
+   "deck": "Rhythms",
+   "front": "Junctional rhythm",
+   "back": "Rate 40-60. P waves are absent, inverted, or after the QRS. Narrow QRS.",
+   "tags": [
+    "rhythm"
+   ]
+  },
+  {
+   "id": "c113",
+   "deck": "Rhythms",
+   "front": "Accelerated junctional rhythm",
+   "back": "A junctional rhythm at 60-100 bpm.",
+   "tags": [
+    "rhythm"
+   ]
+  },
+  {
+   "id": "c114",
+   "deck": "Rhythms",
+   "front": "Junctional tachycardia",
+   "back": "A junctional rhythm above 100 bpm.",
+   "tags": [
+    "rhythm"
+   ]
+  },
+  {
+   "id": "c115",
+   "deck": "Rhythms",
+   "front": "Premature ventricular contraction (PVC)",
+   "back": "An early, wide (≥ 0.12 s), bizarre QRS with no P wave before it, usually followed by a compensatory pause.",
+   "tags": [
+    "rhythm"
+   ]
+  },
+  {
+   "id": "c116",
+   "deck": "Rhythms",
+   "front": "Bigeminy",
+   "back": "Every other beat is a premature beat (for example, PVC-normal-PVC-normal).",
+   "tags": [
+    "rhythm"
+   ]
+  },
+  {
+   "id": "c117",
+   "deck": "Rhythms",
+   "front": "Trigeminy",
+   "back": "Every third beat is a premature beat.",
+   "tags": [
+    "rhythm"
+   ]
+  },
+  {
+   "id": "c118",
+   "deck": "Rhythms",
+   "front": "Couplet",
+   "back": "Two PVCs in a row.",
+   "tags": [
+    "rhythm"
+   ]
+  },
+  {
+   "id": "c119",
+   "deck": "Rhythms",
+   "front": "Ventricular tachycardia (VT)",
+   "back": "Three or more PVCs in a row. Wide QRS, rate usually 100-250. Can be life-threatening: check the patient.",
+   "tags": [
+    "rhythm"
+   ]
+  },
+  {
+   "id": "c120",
+   "deck": "Rhythms",
+   "front": "Ventricular fibrillation (VF)",
+   "back": "Chaotic, irregular waveform with no identifiable QRS complexes. The patient has no pulse. Cardiac arrest: call for help and start CPR/defibrillation.",
+   "tags": [
+    "rhythm"
+   ]
+  },
+  {
+   "id": "c121",
+   "deck": "Rhythms",
+   "front": "Asystole",
+   "back": "A flat line with no electrical activity. Confirm in more than one lead and check the patient.",
+   "tags": [
+    "rhythm"
+   ]
+  },
+  {
+   "id": "c122",
+   "deck": "Rhythms",
+   "front": "Idioventricular rhythm",
+   "back": "Ventricular escape rhythm, rate 20-40, wide QRS, no P waves.",
+   "tags": [
+    "rhythm"
+   ]
+  },
+  {
+   "id": "c123",
+   "deck": "Rhythms",
+   "front": "Accelerated idioventricular rhythm",
+   "back": "A ventricular rhythm at 40-100 bpm with wide QRS complexes.",
+   "tags": [
+    "rhythm"
+   ]
+  },
+  {
+   "id": "c124",
+   "deck": "Rhythms",
+   "front": "First-degree AV block",
+   "back": "PR interval > 0.20 s and constant. Every P wave is followed by a QRS.",
+   "tags": [
+    "rhythm"
+   ]
+  },
+  {
+   "id": "c125",
+   "deck": "Rhythms",
+   "front": "Second-degree AV block, Type I (Wenckebach)",
+   "back": "The PR interval gets progressively longer until a QRS is dropped, then the pattern repeats.",
+   "tags": [
+    "rhythm"
+   ]
+  },
+  {
+   "id": "c126",
+   "deck": "Rhythms",
+   "front": "Second-degree AV block, Type II",
+   "back": "PR interval is constant, but some P waves are not followed by a QRS (dropped beats). More dangerous than Type I.",
+   "tags": [
+    "rhythm"
+   ]
+  },
+  {
+   "id": "c127",
+   "deck": "Rhythms",
+   "front": "Third-degree (complete) AV block",
+   "back": "No relationship between P waves and QRS complexes (AV dissociation). The atria and ventricles beat independently.",
+   "tags": [
+    "rhythm"
+   ]
+  },
+  {
+   "id": "c128",
+   "deck": "Rhythms",
+   "front": "Bundle branch block",
+   "back": "QRS ≥ 0.12 s because one bundle branch conducts slowly. Right BBB: rSR' ('rabbit ears') in V1. Left BBB: broad, notched R in V5-V6.",
+   "tags": [
+    "rhythm"
+   ]
+  },
+  {
+   "id": "c129",
+   "deck": "Rhythms",
+   "front": "Paced rhythm",
+   "back": "Sharp vertical pacemaker spikes before the P wave (atrial pacing), the QRS (ventricular pacing), or both (AV sequential).",
+   "tags": [
+    "rhythm"
+   ]
+  },
+  {
+   "id": "c130",
+   "deck": "Rhythms",
+   "front": "Failure to capture (pacemaker)",
+   "back": "A pacemaker spike that is NOT followed by a P wave or QRS.",
+   "tags": [
+    "rhythm"
+   ]
+  },
+  {
+   "id": "c131",
+   "deck": "Rhythms",
+   "front": "Failure to sense (pacemaker)",
+   "back": "The pacemaker fires when it shouldn't because it didn't detect the patient's own beats. Spikes appear in the wrong places.",
+   "tags": [
+    "rhythm"
+   ]
+  },
+  {
+   "id": "c132",
+   "deck": "Rhythms",
+   "front": "Wolff-Parkinson-White (WPW)",
+   "back": "An extra conduction pathway. Short PR (< 0.12 s), a slurred upstroke of the QRS (delta wave), and a wide QRS.",
+   "tags": [
+    "rhythm"
+   ]
+  },
+  {
+   "id": "c133",
+   "deck": "Rhythms",
+   "front": "What to do first if a strip shows VT or VF",
+   "back": "Check the patient right away (responsiveness, pulse), call for help, and follow your facility's emergency protocol.",
+   "tags": [
+    "rhythm"
+   ]
+  },
+  {
+   "id": "c134",
+   "deck": "Ischemia & 12-Lead Changes",
+   "front": "EKG sign of ischemia",
+   "back": "ST depression and/or T-wave inversion.",
+   "tags": [
+    "12lead"
+   ]
+  },
+  {
+   "id": "c135",
+   "deck": "Ischemia & 12-Lead Changes",
+   "front": "EKG sign of injury (acute MI)",
+   "back": "ST elevation in leads that look at the same area of the heart.",
+   "tags": [
+    "12lead"
+   ]
+  },
+  {
+   "id": "c136",
+   "deck": "Ischemia & 12-Lead Changes",
+   "front": "EKG sign of infarction (dead tissue)",
+   "back": "Pathologic Q waves (wide and deep).",
+   "tags": [
+    "12lead"
+   ]
+  },
+  {
+   "id": "c137",
+   "deck": "Ischemia & 12-Lead Changes",
+   "front": "Inferior MI shows changes in leads...",
+   "back": "II, III, aVF.",
+   "tags": [
+    "12lead"
+   ]
+  },
+  {
+   "id": "c138",
+   "deck": "Ischemia & 12-Lead Changes",
+   "front": "Anterior MI shows changes in leads...",
+   "back": "V3, V4 (often V1-V4 for anteroseptal).",
+   "tags": [
+    "12lead"
+   ]
+  },
+  {
+   "id": "c139",
+   "deck": "Ischemia & 12-Lead Changes",
+   "front": "Lateral MI shows changes in leads...",
+   "back": "I, aVL, V5, V6.",
+   "tags": [
+    "12lead"
+   ]
+  },
+  {
+   "id": "c140",
+   "deck": "Ischemia & 12-Lead Changes",
+   "front": "Why a right-sided EKG for an inferior MI?",
+   "back": "A large share of inferior MIs (roughly a third or more) also involve the right ventricle. A right-sided EKG, especially V4R, checks for that.",
+   "tags": [
+    "12lead"
+   ]
+  },
+  {
+   "id": "c141",
+   "deck": "Ischemia & 12-Lead Changes",
+   "front": "Peaked T waves can suggest...",
+   "back": "High potassium (hyperkalemia).",
+   "tags": [
+    "12lead"
+   ]
+  },
+  {
+   "id": "c142",
+   "deck": "Ischemia & 12-Lead Changes",
+   "front": "Left ventricular hypertrophy (LVH)",
+   "back": "Very tall QRS voltages in the chest leads from a thickened left ventricle.",
+   "tags": [
+    "12lead"
+   ]
+  },
+  {
+   "id": "c143",
+   "deck": "Ischemia & 12-Lead Changes",
+   "front": "Low voltage",
+   "back": "Unusually small QRS complexes. Can occur with obesity, fluid around the heart, or lung disease.",
+   "tags": [
+    "12lead"
+   ]
+  },
+  {
+   "id": "c144",
+   "deck": "Safety & Professional Practice",
+   "front": "HIPAA",
+   "back": "Federal law that protects patients' health information. Share it only with people who need it for care, payment or operations.",
+   "tags": [
+    "safety"
+   ]
+  },
+  {
+   "id": "c145",
+   "deck": "Safety & Professional Practice",
+   "front": "Standard precautions",
+   "back": "Treat all blood and body fluids as potentially infectious. Hand hygiene and gloves as needed.",
+   "tags": [
+    "safety"
+   ]
+  },
+  {
+   "id": "c146",
+   "deck": "Safety & Professional Practice",
+   "front": "Most important way to prevent spreading infection",
+   "back": "Hand hygiene: washing or sanitizing hands before and after patient contact.",
+   "tags": [
+    "safety"
+   ]
+  },
+  {
+   "id": "c147",
+   "deck": "Safety & Professional Practice",
+   "front": "Patient identification",
+   "back": "Use at least two identifiers (for example, full name and date of birth) before any procedure.",
+   "tags": [
+    "safety"
+   ]
+  },
+  {
+   "id": "c148",
+   "deck": "Safety & Professional Practice",
+   "front": "Informed consent / patient rights",
+   "back": "The patient must understand and agree to the procedure and can refuse it.",
+   "tags": [
+    "safety"
+   ]
+  },
+  {
+   "id": "c149",
+   "deck": "Safety & Professional Practice",
+   "front": "Scope of practice for an EKG technician",
+   "back": "Perform and record the EKG accurately and recognize dangerous rhythms to report right away. The provider makes the diagnosis.",
+   "tags": [
+    "safety"
+   ]
+  },
+  {
+   "id": "c150",
+   "deck": "Safety & Professional Practice",
+   "front": "Signs of a possible heart attack to report right away",
+   "back": "Chest pain or pressure, pain spreading to the arm, jaw or back, shortness of breath, sweating, nausea, or dizziness.",
+   "tags": [
+    "safety"
+   ]
+  },
+  {
+   "id": "c151",
+   "deck": "Safety & Professional Practice",
+   "front": "Normal adult resting heart rate",
+   "back": "60-100 bpm.",
+   "tags": [
+    "safety"
+   ]
+  },
+  {
+   "id": "c152",
+   "deck": "Safety & Professional Practice",
+   "front": "Normal adult respiratory rate",
+   "back": "12-20 breaths per minute.",
+   "tags": [
+    "safety"
+   ]
+  },
+  {
+   "id": "c153",
+   "deck": "Safety & Professional Practice",
+   "front": "Normal adult blood pressure",
+   "back": "Below 120/80 mmHg.",
+   "tags": [
+    "safety"
+   ]
+  },
+  {
+   "id": "c154",
+   "deck": "Safety & Professional Practice",
+   "front": "Where to take a pulse in an adult",
+   "back": "Radial artery at the wrist (the most common site). Carotid in an emergency.",
+   "tags": [
+    "safety"
+   ]
+  },
+  {
+   "id": "c155",
+   "deck": "Safety & Professional Practice",
+   "front": "Where to check a pulse on an infant",
+   "back": "Brachial artery (inner upper arm).",
+   "tags": [
+    "safety"
+   ]
+  },
+  {
+   "id": "c156",
+   "deck": "Safety & Professional Practice",
+   "front": "Apical pulse",
+   "back": "Listening with a stethoscope at the apex of the heart (5th intercostal space, left midclavicular line) for a full minute.",
+   "tags": [
+    "safety"
+   ]
+  },
+  {
+   "id": "c157",
+   "deck": "Safety & Professional Practice",
+   "front": "Pulse deficit",
+   "back": "Apical rate minus radial rate. A difference suggests some beats aren't reaching the wrist.",
+   "tags": [
+    "safety"
+   ]
+  },
+  {
+   "id": "c158",
+   "deck": "Safety & Professional Practice",
+   "front": "What to do if a patient becomes unresponsive during an EKG",
+   "back": "Stop, check responsiveness and breathing, call for help or activate the emergency response, and begin CPR if needed.",
+   "tags": [
+    "safety"
+   ]
+  },
+  {
+   "id": "c159",
+   "deck": "Safety & Professional Practice",
+   "front": "Electrical safety with EKG equipment",
+   "back": "Inspect cords for damage, don't use equipment with frayed wires, and keep liquids away.",
+   "tags": [
+    "safety"
+   ]
+  },
+  {
+   "id": "c160",
+   "deck": "Medical Terminology",
+   "front": "brady-",
+   "back": "Slow.",
+   "tags": [
+    "terms"
+   ]
+  },
+  {
+   "id": "c161",
+   "deck": "Medical Terminology",
+   "front": "tachy-",
+   "back": "Fast.",
+   "tags": [
+    "terms"
+   ]
+  },
+  {
+   "id": "c162",
+   "deck": "Medical Terminology",
+   "front": "cardi/o",
+   "back": "Heart.",
+   "tags": [
+    "terms"
+   ]
+  },
+  {
+   "id": "c163",
+   "deck": "Medical Terminology",
+   "front": "-gram",
+   "back": "A record or recording.",
+   "tags": [
+    "terms"
+   ]
+  },
+  {
+   "id": "c164",
+   "deck": "Medical Terminology",
+   "front": "-graph",
+   "back": "An instrument that records.",
+   "tags": [
+    "terms"
+   ]
+  },
+  {
+   "id": "c165",
+   "deck": "Medical Terminology",
+   "front": "brady-cardia",
+   "back": "Slow heart rate (below 60).",
+   "tags": [
+    "terms"
+   ]
+  },
+  {
+   "id": "c166",
+   "deck": "Medical Terminology",
+   "front": "tachy-cardia",
+   "back": "Fast heart rate (above 100).",
+   "tags": [
+    "terms"
+   ]
+  },
+  {
+   "id": "c167",
+   "deck": "Medical Terminology",
+   "front": "arrhythmia / dysrhythmia",
+   "back": "An abnormal heart rhythm.",
+   "tags": [
+    "terms"
+   ]
+  },
+  {
+   "id": "c168",
+   "deck": "Medical Terminology",
+   "front": "myocardium",
+   "back": "Heart muscle.",
+   "tags": [
+    "terms"
+   ]
+  },
+  {
+   "id": "c169",
+   "deck": "Medical Terminology",
+   "front": "endocardium",
+   "back": "Inner lining of the heart.",
+   "tags": [
+    "terms"
+   ]
+  },
+  {
+   "id": "c170",
+   "deck": "Medical Terminology",
+   "front": "pericardium",
+   "back": "Sac around the heart.",
+   "tags": [
+    "terms"
+   ]
+  },
+  {
+   "id": "c171",
+   "deck": "Medical Terminology",
+   "front": "ischemia",
+   "back": "Reduced blood flow (oxygen) to tissue.",
+   "tags": [
+    "terms"
+   ]
+  },
+  {
+   "id": "c172",
+   "deck": "Medical Terminology",
+   "front": "infarction",
+   "back": "Tissue death from lack of blood supply.",
+   "tags": [
+    "terms"
+   ]
+  },
+  {
+   "id": "c173",
+   "deck": "Medical Terminology",
+   "front": "syncope",
+   "back": "Fainting.",
+   "tags": [
+    "terms"
+   ]
+  },
+  {
+   "id": "c174",
+   "deck": "Medical Terminology",
+   "front": "palpitations",
+   "back": "Feeling the heart race, pound or flutter.",
+   "tags": [
+    "terms"
+   ]
+  },
+  {
+   "id": "c175",
+   "deck": "Medical Terminology",
+   "front": "dyspnea",
+   "back": "Difficulty breathing.",
+   "tags": [
+    "terms"
+   ]
+  },
+  {
+   "id": "c176",
+   "deck": "Medical Terminology",
+   "front": "hypertension",
+   "back": "High blood pressure.",
+   "tags": [
+    "terms"
+   ]
+  },
+  {
+   "id": "c177",
+   "deck": "Medical Terminology",
+   "front": "hypotension",
+   "back": "Low blood pressure.",
+   "tags": [
+    "terms"
+   ]
+  },
+  {
+   "id": "c178",
+   "deck": "Medical Terminology",
+   "front": "cyanosis",
+   "back": "Bluish skin color from low oxygen.",
+   "tags": [
+    "terms"
+   ]
+  },
+  {
+   "id": "c179",
+   "deck": "Medical Terminology",
+   "front": "diaphoresis",
+   "back": "Heavy sweating.",
+   "tags": [
+    "terms"
+   ]
+  },
+  {
+   "id": "c180",
+   "deck": "Medical Terminology",
+   "front": "supine",
+   "back": "Lying on the back, face up.",
+   "tags": [
+    "terms"
+   ]
+  },
+  {
+   "id": "c181",
+   "deck": "Medical Terminology",
+   "front": "prone",
+   "back": "Lying on the stomach, face down.",
+   "tags": [
+    "terms"
+   ]
+  },
+  {
+   "id": "c182",
+   "deck": "Medical Terminology",
+   "front": "anterior",
+   "back": "Toward the front of the body.",
+   "tags": [
+    "terms"
+   ]
+  },
+  {
+   "id": "c183",
+   "deck": "Medical Terminology",
+   "front": "posterior",
+   "back": "Toward the back of the body.",
+   "tags": [
+    "terms"
+   ]
+  },
+  {
+   "id": "c184",
+   "deck": "Medical Terminology",
+   "front": "lateral",
+   "back": "Away from the midline (toward the side).",
+   "tags": [
+    "terms"
+   ]
+  },
+  {
+   "id": "c185",
+   "deck": "Medical Terminology",
+   "front": "medial",
+   "back": "Toward the midline.",
+   "tags": [
+    "terms"
+   ]
+  },
+  {
+   "id": "c186",
+   "deck": "Medical Terminology",
+   "front": "proximal",
+   "back": "Closer to where a limb attaches to the trunk.",
+   "tags": [
+    "terms"
+   ]
+  },
+  {
+   "id": "c187",
+   "deck": "Medical Terminology",
+   "front": "distal",
+   "back": "Farther from where a limb attaches to the trunk.",
+   "tags": [
+    "terms"
+   ]
+  },
+  {
+   "id": "c188",
+   "deck": "Medical Terminology",
+   "front": "intercostal",
+   "back": "Between the ribs.",
+   "tags": [
+    "terms"
+   ]
+  },
+  {
+   "id": "c189",
+   "deck": "Medical Terminology",
+   "front": "midclavicular line",
+   "back": "An imaginary vertical line through the middle of the clavicle.",
+   "tags": [
+    "terms"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2955 @@
+{
+"source": "PTB-XL v1.0.3 (Wagner et al., PhysioNet, CC BY 4.0). 12-lead ECGs labeled by cardiologists with SCP-ECG statements; only human-validated, noise-free records were used.",
+"cases": [
+{
+"id": "ptbxl-00151",
+"tag": "NORM",
+"title": "Normal ECG",
+"statements": [
+"normal ECG"
+],
+"codes": [
+"NORM"
+]
+},
+{
+"id": "ptbxl-00309",
+"tag": "NORM",
+"title": "Normal ECG",
+"statements": [
+"normal ECG"
+],
+"codes": [
+"NORM"
+]
+},
+{
+"id": "ptbxl-00443",
+"tag": "NORM",
+"title": "Normal ECG",
+"statements": [
+"normal ECG"
+],
+"codes": [
+"NORM"
+]
+},
+{
+"id": "ptbxl-00446",
+"tag": "NORM",
+"title": "Normal ECG",
+"statements": [
+"normal ECG"
+],
+"codes": [
+"NORM"
+]
+},
+{
+"id": "ptbxl-00655",
+"tag": "NORM",
+"title": "Normal ECG",
+"statements": [
+"normal ECG"
+],
+"codes": [
+"NORM"
+]
+},
+{
+"id": "ptbxl-00660",
+"tag": "NORM",
+"title": "Normal ECG",
+"statements": [
+"normal ECG"
+],
+"codes": [
+"NORM"
+]
+},
+{
+"id": "ptbxl-00687",
+"tag": "NORM",
+"title": "Normal ECG",
+"statements": [
+"normal ECG"
+],
+"codes": [
+"NORM"
+]
+},
+{
+"id": "ptbxl-00771",
+"tag": "NORM",
+"title": "Normal ECG",
+"statements": [
+"normal ECG"
+],
+"codes": [
+"NORM"
+]
+},
+{
+"id": "ptbxl-00863",
+"tag": "NORM",
+"title": "Normal ECG",
+"statements": [
+"normal ECG"
+],
+"codes": [
+"NORM"
+]
+},
+{
+"id": "ptbxl-01022",
+"tag": "NORM",
+"title": "Normal ECG",
+"statements": [
+"normal ECG"
+],
+"codes": [
+"NORM"
+]
+},
+{
+"id": "ptbxl-01029",
+"tag": "NORM",
+"title": "Normal ECG",
+"statements": [
+"normal ECG"
+],
+"codes": [
+"NORM"
+]
+},
+{
+"id": "ptbxl-01058",
+"tag": "NORM",
+"title": "Normal ECG",
+"statements": [
+"normal ECG"
+],
+"codes": [
+"NORM"
+]
+},
+{
+"id": "ptbxl-01129",
+"tag": "NORM",
+"title": "Normal ECG",
+"statements": [
+"normal ECG"
+],
+"codes": [
+"NORM"
+]
+},
+{
+"id": "ptbxl-01147",
+"tag": "NORM",
+"title": "Normal ECG",
+"statements": [
+"normal ECG"
+],
+"codes": [
+"NORM"
+]
+},
+{
+"id": "ptbxl-04605",
+"tag": "SBRAD",
+"title": "Sinus bradycardia",
+"statements": [
+"sinus bradycardia"
+],
+"codes": [
+"SBRAD"
+]
+},
+{
+"id": "ptbxl-04986",
+"tag": "SBRAD",
+"title": "Sinus bradycardia",
+"statements": [
+"sinus bradycardia"
+],
+"codes": [
+"SBRAD"
+]
+},
+{
+"id": "ptbxl-07857",
+"tag": "SBRAD",
+"title": "Sinus bradycardia",
+"statements": [
+"sinus bradycardia"
+],
+"codes": [
+"SBRAD"
+]
+},
+{
+"id": "ptbxl-10083",
+"tag": "SBRAD",
+"title": "Sinus bradycardia",
+"statements": [
+"sinus bradycardia"
+],
+"codes": [
+"SBRAD"
+]
+},
+{
+"id": "ptbxl-00002",
+"tag": "SBRAD",
+"title": "Sinus bradycardia",
+"statements": [
+"normal ECG",
+"sinus bradycardia"
+],
+"codes": [
+"NORM",
+"SBRAD"
+]
+},
+{
+"id": "ptbxl-00012",
+"tag": "SBRAD",
+"title": "Sinus bradycardia",
+"statements": [
+"normal ECG",
+"sinus bradycardia"
+],
+"codes": [
+"NORM",
+"SBRAD"
+]
+},
+{
+"id": "ptbxl-00078",
+"tag": "SBRAD",
+"title": "Sinus bradycardia",
+"statements": [
+"normal ECG",
+"sinus bradycardia"
+],
+"codes": [
+"NORM",
+"SBRAD"
+]
+},
+{
+"id": "ptbxl-00225",
+"tag": "SBRAD",
+"title": "Sinus bradycardia",
+"statements": [
+"normal ECG",
+"sinus bradycardia"
+],
+"codes": [
+"NORM",
+"SBRAD"
+]
+},
+{
+"id": "ptbxl-00543",
+"tag": "SBRAD",
+"title": "Sinus bradycardia",
+"statements": [
+"normal ECG",
+"sinus bradycardia"
+],
+"codes": [
+"NORM",
+"SBRAD"
+]
+},
+{
+"id": "ptbxl-00568",
+"tag": "SBRAD",
+"title": "Sinus bradycardia",
+"statements": [
+"normal ECG",
+"sinus bradycardia"
+],
+"codes": [
+"NORM",
+"SBRAD"
+]
+},
+{
+"id": "ptbxl-01670",
+"tag": "STACH",
+"title": "Sinus tachycardia",
+"statements": [
+"sinus tachycardia"
+],
+"codes": [
+"STACH"
+]
+},
+{
+"id": "ptbxl-02952",
+"tag": "STACH",
+"title": "Sinus tachycardia",
+"statements": [
+"sinus tachycardia"
+],
+"codes": [
+"STACH"
+]
+},
+{
+"id": "ptbxl-04408",
+"tag": "STACH",
+"title": "Sinus tachycardia",
+"statements": [
+"sinus tachycardia"
+],
+"codes": [
+"STACH"
+]
+},
+{
+"id": "ptbxl-04863",
+"tag": "STACH",
+"title": "Sinus tachycardia",
+"statements": [
+"sinus tachycardia"
+],
+"codes": [
+"STACH"
+]
+},
+{
+"id": "ptbxl-05955",
+"tag": "STACH",
+"title": "Sinus tachycardia",
+"statements": [
+"sinus tachycardia"
+],
+"codes": [
+"STACH"
+]
+},
+{
+"id": "ptbxl-06380",
+"tag": "STACH",
+"title": "Sinus tachycardia",
+"statements": [
+"sinus tachycardia"
+],
+"codes": [
+"STACH"
+]
+},
+{
+"id": "ptbxl-00108",
+"tag": "STACH",
+"title": "Sinus tachycardia",
+"statements": [
+"normal ECG",
+"sinus tachycardia"
+],
+"codes": [
+"NORM",
+"STACH"
+]
+},
+{
+"id": "ptbxl-00279",
+"tag": "STACH",
+"title": "Sinus tachycardia",
+"statements": [
+"complete left bundle branch block",
+"sinus tachycardia"
+],
+"codes": [
+"CLBBB",
+"STACH"
+]
+},
+{
+"id": "ptbxl-00698",
+"tag": "STACH",
+"title": "Sinus tachycardia",
+"statements": [
+"normal ECG",
+"sinus tachycardia"
+],
+"codes": [
+"NORM",
+"STACH"
+]
+},
+{
+"id": "ptbxl-00855",
+"tag": "STACH",
+"title": "Sinus tachycardia",
+"statements": [
+"septal hypertrophy",
+"sinus tachycardia"
+],
+"codes": [
+"SEHYP",
+"STACH"
+]
+},
+{
+"id": "ptbxl-00037",
+"tag": "SARRH",
+"title": "Sinus arrhythmia",
+"statements": [
+"normal ECG",
+"sinus arrhythmia"
+],
+"codes": [
+"NORM",
+"SARRH"
+]
+},
+{
+"id": "ptbxl-00098",
+"tag": "SARRH",
+"title": "Sinus arrhythmia",
+"statements": [
+"normal ECG",
+"sinus arrhythmia"
+],
+"codes": [
+"NORM",
+"SARRH"
+]
+},
+{
+"id": "ptbxl-00122",
+"tag": "SARRH",
+"title": "Sinus arrhythmia",
+"statements": [
+"normal ECG",
+"sinus arrhythmia"
+],
+"codes": [
+"NORM",
+"SARRH"
+]
+},
+{
+"id": "ptbxl-00149",
+"tag": "SARRH",
+"title": "Sinus arrhythmia",
+"statements": [
+"normal ECG",
+"sinus arrhythmia"
+],
+"codes": [
+"NORM",
+"SARRH"
+]
+},
+{
+"id": "ptbxl-00163",
+"tag": "SARRH",
+"title": "Sinus arrhythmia",
+"statements": [
+"normal ECG",
+"sinus arrhythmia"
+],
+"codes": [
+"NORM",
+"SARRH"
+]
+},
+{
+"id": "ptbxl-00228",
+"tag": "SARRH",
+"title": "Sinus arrhythmia",
+"statements": [
+"normal ECG",
+"sinus arrhythmia"
+],
+"codes": [
+"NORM",
+"SARRH"
+]
+},
+{
+"id": "ptbxl-00322",
+"tag": "SARRH",
+"title": "Sinus arrhythmia",
+"statements": [
+"normal ECG",
+"sinus arrhythmia"
+],
+"codes": [
+"NORM",
+"SARRH"
+]
+},
+{
+"id": "ptbxl-00328",
+"tag": "SARRH",
+"title": "Sinus arrhythmia",
+"statements": [
+"non-diagnostic T abnormalities",
+"sinus arrhythmia"
+],
+"codes": [
+"NDT",
+"SARRH"
+]
+},
+{
+"id": "ptbxl-04117",
+"tag": "AFIB",
+"title": "Atrial fibrillation",
+"statements": [
+"atrial fibrillation"
+],
+"codes": [
+"AFIB"
+]
+},
+{
+"id": "ptbxl-08215",
+"tag": "AFIB",
+"title": "Atrial fibrillation",
+"statements": [
+"atrial fibrillation"
+],
+"codes": [
+"AFIB"
+]
+},
+{
+"id": "ptbxl-12542",
+"tag": "AFIB",
+"title": "Atrial fibrillation",
+"statements": [
+"atrial fibrillation"
+],
+"codes": [
+"AFIB"
+]
+},
+{
+"id": "ptbxl-14221",
+"tag": "AFIB",
+"title": "Atrial fibrillation",
+"statements": [
+"atrial fibrillation"
+],
+"codes": [
+"AFIB"
+]
+},
+{
+"id": "ptbxl-15834",
+"tag": "AFIB",
+"title": "Atrial fibrillation",
+"statements": [
+"atrial fibrillation"
+],
+"codes": [
+"AFIB"
+]
+},
+{
+"id": "ptbxl-20406",
+"tag": "AFIB",
+"title": "Atrial fibrillation",
+"statements": [
+"atrial fibrillation"
+],
+"codes": [
+"AFIB"
+]
+},
+{
+"id": "ptbxl-00330",
+"tag": "AFIB",
+"title": "Atrial fibrillation",
+"statements": [
+"normal ECG",
+"atrial fibrillation"
+],
+"codes": [
+"NORM",
+"AFIB"
+]
+},
+{
+"id": "ptbxl-00557",
+"tag": "AFIB",
+"title": "Atrial fibrillation",
+"statements": [
+"ischemic in inferior leads",
+"atrial fibrillation"
+],
+"codes": [
+"ISCIN",
+"AFIB"
+]
+},
+{
+"id": "ptbxl-00567",
+"tag": "AFIB",
+"title": "Atrial fibrillation",
+"statements": [
+"inferior myocardial infarction",
+"atrial fibrillation"
+],
+"codes": [
+"IMI",
+"AFIB"
+]
+},
+{
+"id": "ptbxl-00598",
+"tag": "AFIB",
+"title": "Atrial fibrillation",
+"statements": [
+"complete left bundle branch block",
+"atrial fibrillation"
+],
+"codes": [
+"CLBBB",
+"AFIB"
+]
+},
+{
+"id": "ptbxl-00697",
+"tag": "AFIB",
+"title": "Atrial fibrillation",
+"statements": [
+"left ventricular hypertrophy",
+"atrial fibrillation"
+],
+"codes": [
+"LVH",
+"AFIB"
+]
+},
+{
+"id": "ptbxl-00703",
+"tag": "AFIB",
+"title": "Atrial fibrillation",
+"statements": [
+"anteroseptal myocardial infarction",
+"atrial fibrillation"
+],
+"codes": [
+"ASMI",
+"AFIB"
+]
+},
+{
+"id": "ptbxl-00759",
+"tag": "AFIB",
+"title": "Atrial fibrillation",
+"statements": [
+"normal ECG",
+"atrial fibrillation"
+],
+"codes": [
+"NORM",
+"AFIB"
+]
+},
+{
+"id": "ptbxl-00866",
+"tag": "AFIB",
+"title": "Atrial fibrillation",
+"statements": [
+"normal ECG",
+"atrial fibrillation"
+],
+"codes": [
+"NORM",
+"AFIB"
+]
+},
+{
+"id": "ptbxl-00023",
+"tag": "AFLT",
+"title": "Atrial flutter",
+"statements": [
+"atrial flutter"
+],
+"codes": [
+"AFLT"
+]
+},
+{
+"id": "ptbxl-00449",
+"tag": "AFLT",
+"title": "Atrial flutter",
+"statements": [
+"atrial flutter"
+],
+"codes": [
+"AFLT"
+]
+},
+{
+"id": "ptbxl-01773",
+"tag": "AFLT",
+"title": "Atrial flutter",
+"statements": [
+"atrial flutter"
+],
+"codes": [
+"AFLT"
+]
+},
+{
+"id": "ptbxl-02430",
+"tag": "AFLT",
+"title": "Atrial flutter",
+"statements": [
+"atrial flutter"
+],
+"codes": [
+"AFLT"
+]
+},
+{
+"id": "ptbxl-02739",
+"tag": "AFLT",
+"title": "Atrial flutter",
+"statements": [
+"atrial flutter"
+],
+"codes": [
+"AFLT"
+]
+},
+{
+"id": "ptbxl-06179",
+"tag": "AFLT",
+"title": "Atrial flutter",
+"statements": [
+"atrial flutter"
+],
+"codes": [
+"AFLT"
+]
+},
+{
+"id": "ptbxl-06205",
+"tag": "AFLT",
+"title": "Atrial flutter",
+"statements": [
+"atrial flutter"
+],
+"codes": [
+"AFLT"
+]
+},
+{
+"id": "ptbxl-12986",
+"tag": "AFLT",
+"title": "Atrial flutter",
+"statements": [
+"atrial flutter"
+],
+"codes": [
+"AFLT"
+]
+},
+{
+"id": "ptbxl-15106",
+"tag": "AFLT",
+"title": "Atrial flutter",
+"statements": [
+"atrial flutter"
+],
+"codes": [
+"AFLT"
+]
+},
+{
+"id": "ptbxl-00020",
+"tag": "AFLT",
+"title": "Atrial flutter",
+"statements": [
+"atrial flutter",
+"abnormal QRS"
+],
+"codes": [
+"AFLT",
+"ABQRS"
+]
+},
+{
+"id": "ptbxl-01173",
+"tag": "SVTAC",
+"title": "Supraventricular tachycardia",
+"statements": [
+"atrial flutter",
+"supraventricular tachycardia"
+],
+"codes": [
+"AFLT",
+"SVTAC"
+]
+},
+{
+"id": "ptbxl-07075",
+"tag": "SVTAC",
+"title": "Supraventricular tachycardia",
+"statements": [
+"incomplete right bundle branch block",
+"supraventricular tachycardia"
+],
+"codes": [
+"IRBBB",
+"SVTAC"
+]
+},
+{
+"id": "ptbxl-07960",
+"tag": "SVTAC",
+"title": "Supraventricular tachycardia",
+"statements": [
+"complete left bundle branch block",
+"supraventricular tachycardia"
+],
+"codes": [
+"CLBBB",
+"SVTAC"
+]
+},
+{
+"id": "ptbxl-12417",
+"tag": "SVTAC",
+"title": "Supraventricular tachycardia",
+"statements": [
+"complete right bundle branch block",
+"supraventricular tachycardia"
+],
+"codes": [
+"CRBBB",
+"SVTAC"
+]
+},
+{
+"id": "ptbxl-12489",
+"tag": "SVTAC",
+"title": "Supraventricular tachycardia",
+"statements": [
+"paroxysmal supraventricular tachycardia",
+"supraventricular tachycardia"
+],
+"codes": [
+"PSVT",
+"SVTAC"
+]
+},
+{
+"id": "ptbxl-01919",
+"tag": "SVTAC",
+"title": "Supraventricular tachycardia",
+"statements": [
+"paroxysmal supraventricular tachycardia",
+"non-specific ST changes",
+"supraventricular tachycardia"
+],
+"codes": [
+"PSVT",
+"NST_",
+"SVTAC"
+]
+},
+{
+"id": "ptbxl-02051",
+"tag": "PSVT",
+"title": "Paroxysmal SVT",
+"statements": [
+"paroxysmal supraventricular tachycardia"
+],
+"codes": [
+"PSVT"
+]
+},
+{
+"id": "ptbxl-03134",
+"tag": "PSVT",
+"title": "Paroxysmal SVT",
+"statements": [
+"paroxysmal supraventricular tachycardia"
+],
+"codes": [
+"PSVT"
+]
+},
+{
+"id": "ptbxl-07889",
+"tag": "PSVT",
+"title": "Paroxysmal SVT",
+"statements": [
+"paroxysmal supraventricular tachycardia"
+],
+"codes": [
+"PSVT"
+]
+},
+{
+"id": "ptbxl-08461",
+"tag": "PSVT",
+"title": "Paroxysmal SVT",
+"statements": [
+"paroxysmal supraventricular tachycardia"
+],
+"codes": [
+"PSVT"
+]
+},
+{
+"id": "ptbxl-12346",
+"tag": "PSVT",
+"title": "Paroxysmal SVT",
+"statements": [
+"paroxysmal supraventricular tachycardia"
+],
+"codes": [
+"PSVT"
+]
+},
+{
+"id": "ptbxl-10306",
+"tag": "PSVT",
+"title": "Paroxysmal SVT",
+"statements": [
+"paroxysmal supraventricular tachycardia",
+"incomplete right bundle branch block"
+],
+"codes": [
+"PSVT",
+"IRBBB"
+]
+},
+{
+"id": "ptbxl-00191",
+"tag": "1AVB",
+"title": "First-degree AV block",
+"statements": [
+"left ventricular hypertrophy",
+"first degree AV block"
+],
+"codes": [
+"LVH",
+"1AVB"
+]
+},
+{
+"id": "ptbxl-00822",
+"tag": "1AVB",
+"title": "First-degree AV block",
+"statements": [
+"complete left bundle branch block",
+"first degree AV block"
+],
+"codes": [
+"CLBBB",
+"1AVB"
+]
+},
+{
+"id": "ptbxl-01484",
+"tag": "1AVB",
+"title": "First-degree AV block",
+"statements": [
+"first degree AV block",
+"sinus arrhythmia"
+],
+"codes": [
+"1AVB",
+"SARRH"
+]
+},
+{
+"id": "ptbxl-02509",
+"tag": "1AVB",
+"title": "First-degree AV block",
+"statements": [
+"sinus rhythm",
+"first degree AV block"
+],
+"codes": [
+"SR",
+"1AVB"
+]
+},
+{
+"id": "ptbxl-03353",
+"tag": "1AVB",
+"title": "First-degree AV block",
+"statements": [
+"first degree AV block",
+"sinus rhythm"
+],
+"codes": [
+"1AVB",
+"SR"
+]
+},
+{
+"id": "ptbxl-03496",
+"tag": "1AVB",
+"title": "First-degree AV block",
+"statements": [
+"first degree AV block",
+"sinus rhythm"
+],
+"codes": [
+"1AVB",
+"SR"
+]
+},
+{
+"id": "ptbxl-03658",
+"tag": "1AVB",
+"title": "First-degree AV block",
+"statements": [
+"first degree AV block",
+"sinus rhythm"
+],
+"codes": [
+"1AVB",
+"SR"
+]
+},
+{
+"id": "ptbxl-03855",
+"tag": "1AVB",
+"title": "First-degree AV block",
+"statements": [
+"anteroseptal myocardial infarction",
+"first degree AV block"
+],
+"codes": [
+"ASMI",
+"1AVB"
+]
+},
+{
+"id": "ptbxl-03948",
+"tag": "1AVB",
+"title": "First-degree AV block",
+"statements": [
+"first degree AV block",
+"sinus rhythm"
+],
+"codes": [
+"1AVB",
+"SR"
+]
+},
+{
+"id": "ptbxl-04387",
+"tag": "1AVB",
+"title": "First-degree AV block",
+"statements": [
+"first degree AV block",
+"sinus rhythm"
+],
+"codes": [
+"1AVB",
+"SR"
+]
+},
+{
+"id": "ptbxl-14009",
+"tag": "2AVB",
+"title": "Second-degree AV block",
+"statements": [
+"second degree AV block"
+],
+"codes": [
+"2AVB"
+]
+},
+{
+"id": "ptbxl-16401",
+"tag": "2AVB",
+"title": "Second-degree AV block",
+"statements": [
+"atrial flutter",
+"second degree AV block"
+],
+"codes": [
+"AFLT",
+"2AVB"
+]
+},
+{
+"id": "ptbxl-18101",
+"tag": "2AVB",
+"title": "Second-degree AV block",
+"statements": [
+"complete right bundle branch block",
+"second degree AV block"
+],
+"codes": [
+"CRBBB",
+"2AVB"
+]
+},
+{
+"id": "ptbxl-19164",
+"tag": "2AVB",
+"title": "Second-degree AV block",
+"statements": [
+"ischemic in inferolateral leads",
+"second degree AV block",
+"atrial fibrillation"
+],
+"codes": [
+"ISCIL",
+"2AVB",
+"AFIB"
+]
+},
+{
+"id": "ptbxl-03505",
+"tag": "2AVB",
+"title": "Second-degree AV block",
+"statements": [
+"non-specific ischemic",
+"second degree AV block",
+"non-specific ST changes",
+"atrial flutter",
+"supraventricular tachycardia"
+],
+"codes": [
+"ISC_",
+"2AVB",
+"NST_",
+"AFLT",
+"SVTAC"
+]
+},
+{
+"id": "ptbxl-08048",
+"tag": "2AVB",
+"title": "Second-degree AV block",
+"statements": [
+"anteroseptal myocardial infarction",
+"lateral myocardial infarction",
+"non-specific intraventricular conduction disturbance (block)",
+"second degree AV block",
+"left posterior fascicular block"
+],
+"codes": [
+"ASMI",
+"LMI",
+"IVCD",
+"2AVB",
+"LPFB"
+]
+},
+{
+"id": "ptbxl-09136",
+"tag": "2AVB",
+"title": "Second-degree AV block",
+"statements": [
+"non-specific ischemic",
+"incomplete right bundle branch block",
+"digitalis-effect",
+"second degree AV block",
+"non-specific ST changes"
+],
+"codes": [
+"ISC_",
+"IRBBB",
+"DIG",
+"2AVB",
+"NST_"
+]
+},
+{
+"id": "ptbxl-21766",
+"tag": "2AVB",
+"title": "Second-degree AV block",
+"statements": [
+"left ventricular hypertrophy",
+"non-specific ischemic",
+"second degree AV block",
+"ventricular premature complex",
+"abnormal QRS",
+"sinus tachycardia"
+],
+"codes": [
+"LVH",
+"ISC_",
+"2AVB",
+"PVC",
+"ABQRS",
+"STACH"
+]
+},
+{
+"id": "ptbxl-04827",
+"tag": "3AVB",
+"title": "Third-degree AV block",
+"statements": [
+"inferior myocardial infarction",
+"third degree AV block"
+],
+"codes": [
+"IMI",
+"3AVB"
+]
+},
+{
+"id": "ptbxl-08620",
+"tag": "3AVB",
+"title": "Third-degree AV block",
+"statements": [
+"complete left bundle branch block",
+"third degree AV block"
+],
+"codes": [
+"CLBBB",
+"3AVB"
+]
+},
+{
+"id": "ptbxl-08911",
+"tag": "3AVB",
+"title": "Third-degree AV block",
+"statements": [
+"non-specific ischemic",
+"left posterior fascicular block",
+"third degree AV block"
+],
+"codes": [
+"ISC_",
+"LPFB",
+"3AVB"
+]
+},
+{
+"id": "ptbxl-16151",
+"tag": "3AVB",
+"title": "Third-degree AV block",
+"statements": [
+"complete left bundle branch block",
+"third degree AV block",
+"sinus bradycardia"
+],
+"codes": [
+"CLBBB",
+"3AVB",
+"SBRAD"
+]
+},
+{
+"id": "ptbxl-21533",
+"tag": "3AVB",
+"title": "Third-degree AV block",
+"statements": [
+"anteroseptal myocardial infarction",
+"complete left bundle branch block",
+"third degree AV block"
+],
+"codes": [
+"ASMI",
+"CLBBB",
+"3AVB"
+]
+},
+{
+"id": "ptbxl-00959",
+"tag": "3AVB",
+"title": "Third-degree AV block",
+"statements": [
+"anteroseptal myocardial infarction",
+"incomplete right bundle branch block",
+"third degree AV block",
+"sinus rhythm"
+],
+"codes": [
+"ASMI",
+"IRBBB",
+"3AVB",
+"SR"
+]
+},
+{
+"id": "ptbxl-16271",
+"tag": "3AVB",
+"title": "Third-degree AV block",
+"statements": [
+"anteroseptal myocardial infarction",
+"inferior myocardial infarction",
+"third degree AV block",
+"Q waves present"
+],
+"codes": [
+"ASMI",
+"IMI",
+"3AVB",
+"QWAVE"
+]
+},
+{
+"id": "ptbxl-07688",
+"tag": "3AVB",
+"title": "Third-degree AV block",
+"statements": [
+"third degree AV block",
+"left ventricular hypertrophy",
+"non-specific ischemic",
+"non-specific ST changes",
+"sinus rhythm"
+],
+"codes": [
+"3AVB",
+"LVH",
+"ISC_",
+"NST_",
+"SR"
+]
+},
+{
+"id": "ptbxl-00517",
+"tag": "CLBBB",
+"title": "Complete left bundle branch block",
+"statements": [
+"complete left bundle branch block"
+],
+"codes": [
+"CLBBB"
+]
+},
+{
+"id": "ptbxl-00946",
+"tag": "CLBBB",
+"title": "Complete left bundle branch block",
+"statements": [
+"complete left bundle branch block"
+],
+"codes": [
+"CLBBB"
+]
+},
+{
+"id": "ptbxl-01564",
+"tag": "CLBBB",
+"title": "Complete left bundle branch block",
+"statements": [
+"complete left bundle branch block"
+],
+"codes": [
+"CLBBB"
+]
+},
+{
+"id": "ptbxl-02615",
+"tag": "CLBBB",
+"title": "Complete left bundle branch block",
+"statements": [
+"complete left bundle branch block"
+],
+"codes": [
+"CLBBB"
+]
+},
+{
+"id": "ptbxl-02741",
+"tag": "CLBBB",
+"title": "Complete left bundle branch block",
+"statements": [
+"complete left bundle branch block"
+],
+"codes": [
+"CLBBB"
+]
+},
+{
+"id": "ptbxl-06154",
+"tag": "CLBBB",
+"title": "Complete left bundle branch block",
+"statements": [
+"complete left bundle branch block"
+],
+"codes": [
+"CLBBB"
+]
+},
+{
+"id": "ptbxl-07296",
+"tag": "CLBBB",
+"title": "Complete left bundle branch block",
+"statements": [
+"complete left bundle branch block"
+],
+"codes": [
+"CLBBB"
+]
+},
+{
+"id": "ptbxl-07304",
+"tag": "CLBBB",
+"title": "Complete left bundle branch block",
+"statements": [
+"complete left bundle branch block"
+],
+"codes": [
+"CLBBB"
+]
+},
+{
+"id": "ptbxl-08581",
+"tag": "CLBBB",
+"title": "Complete left bundle branch block",
+"statements": [
+"complete left bundle branch block"
+],
+"codes": [
+"CLBBB"
+]
+},
+{
+"id": "ptbxl-10709",
+"tag": "CLBBB",
+"title": "Complete left bundle branch block",
+"statements": [
+"complete left bundle branch block"
+],
+"codes": [
+"CLBBB"
+]
+},
+{
+"id": "ptbxl-03461",
+"tag": "CRBBB",
+"title": "Complete right bundle branch block",
+"statements": [
+"complete right bundle branch block"
+],
+"codes": [
+"CRBBB"
+]
+},
+{
+"id": "ptbxl-05212",
+"tag": "CRBBB",
+"title": "Complete right bundle branch block",
+"statements": [
+"complete right bundle branch block"
+],
+"codes": [
+"CRBBB"
+]
+},
+{
+"id": "ptbxl-13015",
+"tag": "CRBBB",
+"title": "Complete right bundle branch block",
+"statements": [
+"complete right bundle branch block"
+],
+"codes": [
+"CRBBB"
+]
+},
+{
+"id": "ptbxl-15526",
+"tag": "CRBBB",
+"title": "Complete right bundle branch block",
+"statements": [
+"complete right bundle branch block"
+],
+"codes": [
+"CRBBB"
+]
+},
+{
+"id": "ptbxl-00621",
+"tag": "CRBBB",
+"title": "Complete right bundle branch block",
+"statements": [
+"complete right bundle branch block",
+"sinus rhythm"
+],
+"codes": [
+"CRBBB",
+"SR"
+]
+},
+{
+"id": "ptbxl-00903",
+"tag": "CRBBB",
+"title": "Complete right bundle branch block",
+"statements": [
+"complete right bundle branch block",
+"sinus rhythm"
+],
+"codes": [
+"CRBBB",
+"SR"
+]
+},
+{
+"id": "ptbxl-01024",
+"tag": "CRBBB",
+"title": "Complete right bundle branch block",
+"statements": [
+"complete right bundle branch block",
+"sinus rhythm"
+],
+"codes": [
+"CRBBB",
+"SR"
+]
+},
+{
+"id": "ptbxl-01123",
+"tag": "CRBBB",
+"title": "Complete right bundle branch block",
+"statements": [
+"complete right bundle branch block",
+"sinus rhythm"
+],
+"codes": [
+"CRBBB",
+"SR"
+]
+},
+{
+"id": "ptbxl-01328",
+"tag": "CRBBB",
+"title": "Complete right bundle branch block",
+"statements": [
+"complete right bundle branch block",
+"sinus rhythm"
+],
+"codes": [
+"CRBBB",
+"SR"
+]
+},
+{
+"id": "ptbxl-02034",
+"tag": "CRBBB",
+"title": "Complete right bundle branch block",
+"statements": [
+"complete right bundle branch block",
+"sinus rhythm"
+],
+"codes": [
+"CRBBB",
+"SR"
+]
+},
+{
+"id": "ptbxl-00479",
+"tag": "LAFB",
+"title": "Left anterior fascicular block",
+"statements": [
+"left anterior fascicular block"
+],
+"codes": [
+"LAFB"
+]
+},
+{
+"id": "ptbxl-02252",
+"tag": "LAFB",
+"title": "Left anterior fascicular block",
+"statements": [
+"left anterior fascicular block"
+],
+"codes": [
+"LAFB"
+]
+},
+{
+"id": "ptbxl-04444",
+"tag": "LAFB",
+"title": "Left anterior fascicular block",
+"statements": [
+"left anterior fascicular block"
+],
+"codes": [
+"LAFB"
+]
+},
+{
+"id": "ptbxl-12195",
+"tag": "LAFB",
+"title": "Left anterior fascicular block",
+"statements": [
+"left anterior fascicular block"
+],
+"codes": [
+"LAFB"
+]
+},
+{
+"id": "ptbxl-13965",
+"tag": "LAFB",
+"title": "Left anterior fascicular block",
+"statements": [
+"left anterior fascicular block"
+],
+"codes": [
+"LAFB"
+]
+},
+{
+"id": "ptbxl-14123",
+"tag": "LAFB",
+"title": "Left anterior fascicular block",
+"statements": [
+"left anterior fascicular block"
+],
+"codes": [
+"LAFB"
+]
+},
+{
+"id": "ptbxl-02145",
+"tag": "WPW",
+"title": "Wolff-Parkinson-White",
+"statements": [
+"Wolf-Parkinson-White syndrome"
+],
+"codes": [
+"WPW"
+]
+},
+{
+"id": "ptbxl-05303",
+"tag": "WPW",
+"title": "Wolff-Parkinson-White",
+"statements": [
+"Wolf-Parkinson-White syndrome",
+"sinus rhythm"
+],
+"codes": [
+"WPW",
+"SR"
+]
+},
+{
+"id": "ptbxl-06240",
+"tag": "WPW",
+"title": "Wolff-Parkinson-White",
+"statements": [
+"Wolf-Parkinson-White syndrome",
+"sinus rhythm"
+],
+"codes": [
+"WPW",
+"SR"
+]
+},
+{
+"id": "ptbxl-09699",
+"tag": "WPW",
+"title": "Wolff-Parkinson-White",
+"statements": [
+"Wolf-Parkinson-White syndrome",
+"sinus bradycardia"
+],
+"codes": [
+"WPW",
+"SBRAD"
+]
+},
+{
+"id": "ptbxl-09795",
+"tag": "WPW",
+"title": "Wolff-Parkinson-White",
+"statements": [
+"Wolf-Parkinson-White syndrome",
+"sinus rhythm"
+],
+"codes": [
+"WPW",
+"SR"
+]
+},
+{
+"id": "ptbxl-09823",
+"tag": "WPW",
+"title": "Wolff-Parkinson-White",
+"statements": [
+"Wolf-Parkinson-White syndrome",
+"sinus rhythm"
+],
+"codes": [
+"WPW",
+"SR"
+]
+},
+{
+"id": "ptbxl-10053",
+"tag": "WPW",
+"title": "Wolff-Parkinson-White",
+"statements": [
+"Wolf-Parkinson-White syndrome",
+"sinus rhythm"
+],
+"codes": [
+"WPW",
+"SR"
+]
+},
+{
+"id": "ptbxl-11889",
+"tag": "WPW",
+"title": "Wolff-Parkinson-White",
+"statements": [
+"Wolf-Parkinson-White syndrome",
+"sinus rhythm"
+],
+"codes": [
+"WPW",
+"SR"
+]
+},
+{
+"id": "ptbxl-00144",
+"tag": "PACE",
+"title": "Paced rhythm",
+"statements": [
+"normal functioning artificial pacemaker"
+],
+"codes": [
+"PACE"
+]
+},
+{
+"id": "ptbxl-01641",
+"tag": "PACE",
+"title": "Paced rhythm",
+"statements": [
+"normal functioning artificial pacemaker"
+],
+"codes": [
+"PACE"
+]
+},
+{
+"id": "ptbxl-01674",
+"tag": "PACE",
+"title": "Paced rhythm",
+"statements": [
+"normal functioning artificial pacemaker"
+],
+"codes": [
+"PACE"
+]
+},
+{
+"id": "ptbxl-02090",
+"tag": "PACE",
+"title": "Paced rhythm",
+"statements": [
+"normal functioning artificial pacemaker"
+],
+"codes": [
+"PACE"
+]
+},
+{
+"id": "ptbxl-02205",
+"tag": "PACE",
+"title": "Paced rhythm",
+"statements": [
+"normal functioning artificial pacemaker"
+],
+"codes": [
+"PACE"
+]
+},
+{
+"id": "ptbxl-02218",
+"tag": "PACE",
+"title": "Paced rhythm",
+"statements": [
+"normal functioning artificial pacemaker"
+],
+"codes": [
+"PACE"
+]
+},
+{
+"id": "ptbxl-02486",
+"tag": "PACE",
+"title": "Paced rhythm",
+"statements": [
+"normal functioning artificial pacemaker"
+],
+"codes": [
+"PACE"
+]
+},
+{
+"id": "ptbxl-02664",
+"tag": "PACE",
+"title": "Paced rhythm",
+"statements": [
+"normal functioning artificial pacemaker"
+],
+"codes": [
+"PACE"
+]
+},
+{
+"id": "ptbxl-02828",
+"tag": "PACE",
+"title": "Paced rhythm",
+"statements": [
+"normal functioning artificial pacemaker"
+],
+"codes": [
+"PACE"
+]
+},
+{
+"id": "ptbxl-03672",
+"tag": "PACE",
+"title": "Paced rhythm",
+"statements": [
+"normal functioning artificial pacemaker"
+],
+"codes": [
+"PACE"
+]
+},
+{
+"id": "ptbxl-00665",
+"tag": "PVC",
+"title": "Premature ventricular complexes",
+"statements": [
+"non-diagnostic T abnormalities",
+"ventricular premature complex"
+],
+"codes": [
+"NDT",
+"PVC"
+]
+},
+{
+"id": "ptbxl-01339",
+"tag": "PVC",
+"title": "Premature ventricular complexes",
+"statements": [
+"anteroseptal myocardial infarction",
+"ventricular premature complex"
+],
+"codes": [
+"ASMI",
+"PVC"
+]
+},
+{
+"id": "ptbxl-02434",
+"tag": "PVC",
+"title": "Premature ventricular complexes",
+"statements": [
+"non-diagnostic T abnormalities",
+"ventricular premature complex"
+],
+"codes": [
+"NDT",
+"PVC"
+]
+},
+{
+"id": "ptbxl-02503",
+"tag": "PVC",
+"title": "Premature ventricular complexes",
+"statements": [
+"anteroseptal myocardial infarction",
+"ventricular premature complex"
+],
+"codes": [
+"ASMI",
+"PVC"
+]
+},
+{
+"id": "ptbxl-03188",
+"tag": "PVC",
+"title": "Premature ventricular complexes",
+"statements": [
+"non-diagnostic T abnormalities",
+"ventricular premature complex"
+],
+"codes": [
+"NDT",
+"PVC"
+]
+},
+{
+"id": "ptbxl-03962",
+"tag": "PVC",
+"title": "Premature ventricular complexes",
+"statements": [
+"normal ECG",
+"ventricular premature complex"
+],
+"codes": [
+"NORM",
+"PVC"
+]
+},
+{
+"id": "ptbxl-04637",
+"tag": "PVC",
+"title": "Premature ventricular complexes",
+"statements": [
+"ventricular premature complex",
+"bigeminal pattern (unknown origin, SV or Ventricular)"
+],
+"codes": [
+"PVC",
+"BIGU"
+]
+},
+{
+"id": "ptbxl-04953",
+"tag": "PVC",
+"title": "Premature ventricular complexes",
+"statements": [
+"anterior myocardial infarction",
+"ventricular premature complex"
+],
+"codes": [
+"AMI",
+"PVC"
+]
+},
+{
+"id": "ptbxl-05934",
+"tag": "PVC",
+"title": "Premature ventricular complexes",
+"statements": [
+"non-diagnostic T abnormalities",
+"ventricular premature complex"
+],
+"codes": [
+"NDT",
+"PVC"
+]
+},
+{
+"id": "ptbxl-06224",
+"tag": "PVC",
+"title": "Premature ventricular complexes",
+"statements": [
+"anteroseptal myocardial infarction",
+"ventricular premature complex"
+],
+"codes": [
+"ASMI",
+"PVC"
+]
+},
+{
+"id": "ptbxl-08872",
+"tag": "BIGU",
+"title": "Bigeminy",
+"statements": [
+"ventricular premature complex",
+"bigeminal pattern (unknown origin, SV or Ventricular)"
+],
+"codes": [
+"PVC",
+"BIGU"
+]
+},
+{
+"id": "ptbxl-16162",
+"tag": "BIGU",
+"title": "Bigeminy",
+"statements": [
+"ischemic in anterolateral leads",
+"bigeminal pattern (unknown origin, SV or Ventricular)"
+],
+"codes": [
+"ISCAL",
+"BIGU"
+]
+},
+{
+"id": "ptbxl-02160",
+"tag": "BIGU",
+"title": "Bigeminy",
+"statements": [
+"ischemic in anterolateral leads",
+"sinus tachycardia",
+"bigeminal pattern (unknown origin, SV or Ventricular)"
+],
+"codes": [
+"ISCAL",
+"STACH",
+"BIGU"
+]
+},
+{
+"id": "ptbxl-02184",
+"tag": "BIGU",
+"title": "Bigeminy",
+"statements": [
+"anteroseptal myocardial infarction",
+"sinus rhythm",
+"bigeminal pattern (unknown origin, SV or Ventricular)"
+],
+"codes": [
+"ASMI",
+"SR",
+"BIGU"
+]
+},
+{
+"id": "ptbxl-04079",
+"tag": "BIGU",
+"title": "Bigeminy",
+"statements": [
+"normal ECG",
+"sinus rhythm",
+"bigeminal pattern (unknown origin, SV or Ventricular)"
+],
+"codes": [
+"NORM",
+"SR",
+"BIGU"
+]
+},
+{
+"id": "ptbxl-04262",
+"tag": "BIGU",
+"title": "Bigeminy",
+"statements": [
+"normal ECG",
+"sinus rhythm",
+"bigeminal pattern (unknown origin, SV or Ventricular)"
+],
+"codes": [
+"NORM",
+"SR",
+"BIGU"
+]
+},
+{
+"id": "ptbxl-06247",
+"tag": "TRIGU",
+"title": "Trigeminy",
+"statements": [
+"non-specific ST changes",
+"sinus rhythm",
+"trigeminal pattern (unknown origin, SV or Ventricular)"
+],
+"codes": [
+"NST_",
+"SR",
+"TRIGU"
+]
+},
+{
+"id": "ptbxl-15535",
+"tag": "TRIGU",
+"title": "Trigeminy",
+"statements": [
+"anteroseptal myocardial infarction",
+"ventricular premature complex",
+"trigeminal pattern (unknown origin, SV or Ventricular)"
+],
+"codes": [
+"ASMI",
+"PVC",
+"TRIGU"
+]
+},
+{
+"id": "ptbxl-16425",
+"tag": "TRIGU",
+"title": "Trigeminy",
+"statements": [
+"normal ECG",
+"sinus rhythm",
+"trigeminal pattern (unknown origin, SV or Ventricular)"
+],
+"codes": [
+"NORM",
+"SR",
+"TRIGU"
+]
+},
+{
+"id": "ptbxl-20052",
+"tag": "TRIGU",
+"title": "Trigeminy",
+"statements": [
+"non-specific ischemic",
+"sinus tachycardia",
+"trigeminal pattern (unknown origin, SV or Ventricular)"
+],
+"codes": [
+"ISC_",
+"STACH",
+"TRIGU"
+]
+},
+{
+"id": "ptbxl-05911",
+"tag": "LVH",
+"title": "Left ventricular hypertrophy",
+"statements": [
+"left ventricular hypertrophy"
+],
+"codes": [
+"LVH"
+]
+},
+{
+"id": "ptbxl-09089",
+"tag": "LVH",
+"title": "Left ventricular hypertrophy",
+"statements": [
+"left ventricular hypertrophy"
+],
+"codes": [
+"LVH"
+]
+},
+{
+"id": "ptbxl-00138",
+"tag": "LVH",
+"title": "Left ventricular hypertrophy",
+"statements": [
+"left ventricular hypertrophy",
+"sinus rhythm"
+],
+"codes": [
+"LVH",
+"SR"
+]
+},
+{
+"id": "ptbxl-00534",
+"tag": "LVH",
+"title": "Left ventricular hypertrophy",
+"statements": [
+"non-specific ischemic",
+"left ventricular hypertrophy"
+],
+"codes": [
+"ISC_",
+"LVH"
+]
+},
+{
+"id": "ptbxl-00542",
+"tag": "LVH",
+"title": "Left ventricular hypertrophy",
+"statements": [
+"left ventricular hypertrophy",
+"sinus rhythm"
+],
+"codes": [
+"LVH",
+"SR"
+]
+},
+{
+"id": "ptbxl-01048",
+"tag": "LVH",
+"title": "Left ventricular hypertrophy",
+"statements": [
+"left ventricular hypertrophy",
+"non-specific ischemic"
+],
+"codes": [
+"LVH",
+"ISC_"
+]
+},
+{
+"id": "ptbxl-01370",
+"tag": "LVH",
+"title": "Left ventricular hypertrophy",
+"statements": [
+"left ventricular hypertrophy",
+"sinus rhythm"
+],
+"codes": [
+"LVH",
+"SR"
+]
+},
+{
+"id": "ptbxl-01451",
+"tag": "LVH",
+"title": "Left ventricular hypertrophy",
+"statements": [
+"left ventricular hypertrophy",
+"sinus rhythm"
+],
+"codes": [
+"LVH",
+"SR"
+]
+},
+{
+"id": "ptbxl-02792",
+"tag": "IMI",
+"title": "Inferior myocardial infarction",
+"statements": [
+"inferior myocardial infarction"
+],
+"codes": [
+"IMI"
+]
+},
+{
+"id": "ptbxl-07825",
+"tag": "IMI",
+"title": "Inferior myocardial infarction",
+"statements": [
+"inferior myocardial infarction"
+],
+"codes": [
+"IMI"
+]
+},
+{
+"id": "ptbxl-12941",
+"tag": "IMI",
+"title": "Inferior myocardial infarction",
+"statements": [
+"inferior myocardial infarction"
+],
+"codes": [
+"IMI"
+]
+},
+{
+"id": "ptbxl-00290",
+"tag": "IMI",
+"title": "Inferior myocardial infarction",
+"statements": [
+"inferior myocardial infarction",
+"sinus rhythm"
+],
+"codes": [
+"IMI",
+"SR"
+]
+},
+{
+"id": "ptbxl-00532",
+"tag": "IMI",
+"title": "Inferior myocardial infarction",
+"statements": [
+"inferior myocardial infarction",
+"sinus rhythm"
+],
+"codes": [
+"IMI",
+"SR"
+]
+},
+{
+"id": "ptbxl-01373",
+"tag": "IMI",
+"title": "Inferior myocardial infarction",
+"statements": [
+"inferior myocardial infarction",
+"sinus rhythm"
+],
+"codes": [
+"IMI",
+"SR"
+]
+},
+{
+"id": "ptbxl-01577",
+"tag": "IMI",
+"title": "Inferior myocardial infarction",
+"statements": [
+"inferior myocardial infarction",
+"sinus rhythm"
+],
+"codes": [
+"IMI",
+"SR"
+]
+},
+{
+"id": "ptbxl-01606",
+"tag": "IMI",
+"title": "Inferior myocardial infarction",
+"statements": [
+"inferior myocardial infarction",
+"sinus rhythm"
+],
+"codes": [
+"IMI",
+"SR"
+]
+},
+{
+"id": "ptbxl-01737",
+"tag": "IMI",
+"title": "Inferior myocardial infarction",
+"statements": [
+"inferior myocardial infarction",
+"sinus rhythm"
+],
+"codes": [
+"IMI",
+"SR"
+]
+},
+{
+"id": "ptbxl-02134",
+"tag": "IMI",
+"title": "Inferior myocardial infarction",
+"statements": [
+"inferior myocardial infarction",
+"sinus rhythm"
+],
+"codes": [
+"IMI",
+"SR"
+]
+},
+{
+"id": "ptbxl-01278",
+"tag": "ASMI",
+"title": "Anteroseptal myocardial infarction",
+"statements": [
+"anteroseptal myocardial infarction"
+],
+"codes": [
+"ASMI"
+]
+},
+{
+"id": "ptbxl-07790",
+"tag": "ASMI",
+"title": "Anteroseptal myocardial infarction",
+"statements": [
+"anteroseptal myocardial infarction"
+],
+"codes": [
+"ASMI"
+]
+},
+{
+"id": "ptbxl-10055",
+"tag": "ASMI",
+"title": "Anteroseptal myocardial infarction",
+"statements": [
+"anteroseptal myocardial infarction"
+],
+"codes": [
+"ASMI"
+]
+},
+{
+"id": "ptbxl-00177",
+"tag": "ASMI",
+"title": "Anteroseptal myocardial infarction",
+"statements": [
+"anteroseptal myocardial infarction",
+"sinus rhythm"
+],
+"codes": [
+"ASMI",
+"SR"
+]
+},
+{
+"id": "ptbxl-00492",
+"tag": "ASMI",
+"title": "Anteroseptal myocardial infarction",
+"statements": [
+"anteroseptal myocardial infarction",
+"sinus rhythm"
+],
+"codes": [
+"ASMI",
+"SR"
+]
+},
+{
+"id": "ptbxl-00518",
+"tag": "ASMI",
+"title": "Anteroseptal myocardial infarction",
+"statements": [
+"anteroseptal myocardial infarction",
+"sinus rhythm"
+],
+"codes": [
+"ASMI",
+"SR"
+]
+},
+{
+"id": "ptbxl-00623",
+"tag": "ASMI",
+"title": "Anteroseptal myocardial infarction",
+"statements": [
+"anterolateral myocardial infarction",
+"anteroseptal myocardial infarction"
+],
+"codes": [
+"ALMI",
+"ASMI"
+]
+},
+{
+"id": "ptbxl-00854",
+"tag": "ASMI",
+"title": "Anteroseptal myocardial infarction",
+"statements": [
+"anteroseptal myocardial infarction",
+"ischemic in anterolateral leads"
+],
+"codes": [
+"ASMI",
+"ISCAL"
+]
+},
+{
+"id": "ptbxl-00943",
+"tag": "ASMI",
+"title": "Anteroseptal myocardial infarction",
+"statements": [
+"anteroseptal myocardial infarction",
+"sinus tachycardia"
+],
+"codes": [
+"ASMI",
+"STACH"
+]
+},
+{
+"id": "ptbxl-01153",
+"tag": "ASMI",
+"title": "Anteroseptal myocardial infarction",
+"statements": [
+"anteroseptal myocardial infarction",
+"inferior myocardial infarction"
+],
+"codes": [
+"ASMI",
+"IMI"
+]
+},
+{
+"id": "ptbxl-04004",
+"tag": "AMI",
+"title": "Anterior myocardial infarction",
+"statements": [
+"anterior myocardial infarction",
+"inferior myocardial infarction"
+],
+"codes": [
+"AMI",
+"IMI"
+]
+},
+{
+"id": "ptbxl-11998",
+"tag": "AMI",
+"title": "Anterior myocardial infarction",
+"statements": [
+"anterior myocardial infarction",
+"inferior myocardial infarction"
+],
+"codes": [
+"AMI",
+"IMI"
+]
+},
+{
+"id": "ptbxl-15865",
+"tag": "AMI",
+"title": "Anterior myocardial infarction",
+"statements": [
+"anterior myocardial infarction",
+"sinus rhythm"
+],
+"codes": [
+"AMI",
+"SR"
+]
+},
+{
+"id": "ptbxl-17493",
+"tag": "AMI",
+"title": "Anterior myocardial infarction",
+"statements": [
+"anterior myocardial infarction",
+"sinus rhythm"
+],
+"codes": [
+"AMI",
+"SR"
+]
+},
+{
+"id": "ptbxl-01853",
+"tag": "AMI",
+"title": "Anterior myocardial infarction",
+"statements": [
+"inferior myocardial infarction",
+"anterior myocardial infarction",
+"sinus rhythm"
+],
+"codes": [
+"IMI",
+"AMI",
+"SR"
+]
+},
+{
+"id": "ptbxl-03599",
+"tag": "AMI",
+"title": "Anterior myocardial infarction",
+"statements": [
+"anterior myocardial infarction",
+"abnormal QRS",
+"sinus tachycardia"
+],
+"codes": [
+"AMI",
+"ABQRS",
+"STACH"
+]
+},
+{
+"id": "ptbxl-05793",
+"tag": "AMI",
+"title": "Anterior myocardial infarction",
+"statements": [
+"anterior myocardial infarction",
+"abnormal QRS",
+"sinus rhythm"
+],
+"codes": [
+"AMI",
+"ABQRS",
+"SR"
+]
+},
+{
+"id": "ptbxl-05862",
+"tag": "AMI",
+"title": "Anterior myocardial infarction",
+"statements": [
+"anterior myocardial infarction",
+"abnormal QRS",
+"sinus rhythm"
+],
+"codes": [
+"AMI",
+"ABQRS",
+"SR"
+]
+},
+{
+"id": "ptbxl-01433",
+"tag": "ALMI",
+"title": "Anterolateral myocardial infarction",
+"statements": [
+"anteroseptal myocardial infarction",
+"anterolateral myocardial infarction"
+],
+"codes": [
+"ASMI",
+"ALMI"
+]
+},
+{
+"id": "ptbxl-02846",
+"tag": "ALMI",
+"title": "Anterolateral myocardial infarction",
+"statements": [
+"anterolateral myocardial infarction",
+"anteroseptal myocardial infarction"
+],
+"codes": [
+"ALMI",
+"ASMI"
+]
+},
+{
+"id": "ptbxl-06552",
+"tag": "ALMI",
+"title": "Anterolateral myocardial infarction",
+"statements": [
+"anterolateral myocardial infarction",
+"anteroseptal myocardial infarction"
+],
+"codes": [
+"ALMI",
+"ASMI"
+]
+},
+{
+"id": "ptbxl-09100",
+"tag": "ALMI",
+"title": "Anterolateral myocardial infarction",
+"statements": [
+"anteroseptal myocardial infarction",
+"anterolateral myocardial infarction"
+],
+"codes": [
+"ASMI",
+"ALMI"
+]
+},
+{
+"id": "ptbxl-13868",
+"tag": "ALMI",
+"title": "Anterolateral myocardial infarction",
+"statements": [
+"anterolateral myocardial infarction",
+"sinus rhythm"
+],
+"codes": [
+"ALMI",
+"SR"
+]
+},
+{
+"id": "ptbxl-16406",
+"tag": "ALMI",
+"title": "Anterolateral myocardial infarction",
+"statements": [
+"anterolateral myocardial infarction",
+"left anterior fascicular block"
+],
+"codes": [
+"ALMI",
+"LAFB"
+]
+},
+{
+"id": "ptbxl-02118",
+"tag": "ILMI",
+"title": "Inferolateral myocardial infarction",
+"statements": [
+"inferolateral myocardial infarction"
+],
+"codes": [
+"ILMI"
+]
+},
+{
+"id": "ptbxl-03219",
+"tag": "ILMI",
+"title": "Inferolateral myocardial infarction",
+"statements": [
+"inferolateral myocardial infarction"
+],
+"codes": [
+"ILMI"
+]
+},
+{
+"id": "ptbxl-06211",
+"tag": "ILMI",
+"title": "Inferolateral myocardial infarction",
+"statements": [
+"inferolateral myocardial infarction"
+],
+"codes": [
+"ILMI"
+]
+},
+{
+"id": "ptbxl-00947",
+"tag": "ILMI",
+"title": "Inferolateral myocardial infarction",
+"statements": [
+"inferolateral myocardial infarction",
+"sinus rhythm"
+],
+"codes": [
+"ILMI",
+"SR"
+]
+},
+{
+"id": "ptbxl-03376",
+"tag": "ILMI",
+"title": "Inferolateral myocardial infarction",
+"statements": [
+"inferolateral myocardial infarction",
+"sinus rhythm"
+],
+"codes": [
+"ILMI",
+"SR"
+]
+},
+{
+"id": "ptbxl-08652",
+"tag": "ILMI",
+"title": "Inferolateral myocardial infarction",
+"statements": [
+"inferolateral myocardial infarction",
+"sinus rhythm"
+],
+"codes": [
+"ILMI",
+"SR"
+]
+},
+{
+"id": "ptbxl-00167",
+"tag": "ISCAL",
+"title": "Ischemia in anterolateral leads",
+"statements": [
+"ischemic in anterolateral leads",
+"sinus rhythm"
+],
+"codes": [
+"ISCAL",
+"SR"
+]
+},
+{
+"id": "ptbxl-01429",
+"tag": "ISCAL",
+"title": "Ischemia in anterolateral leads",
+"statements": [
+"ischemic in anterolateral leads",
+"sinus rhythm"
+],
+"codes": [
+"ISCAL",
+"SR"
+]
+},
+{
+"id": "ptbxl-01537",
+"tag": "ISCAL",
+"title": "Ischemia in anterolateral leads",
+"statements": [
+"anteroseptal myocardial infarction",
+"ischemic in anterolateral leads"
+],
+"codes": [
+"ASMI",
+"ISCAL"
+]
+},
+{
+"id": "ptbxl-02114",
+"tag": "ISCAL",
+"title": "Ischemia in anterolateral leads",
+"statements": [
+"ischemic in anterolateral leads",
+"sinus rhythm"
+],
+"codes": [
+"ISCAL",
+"SR"
+]
+},
+{
+"id": "ptbxl-02922",
+"tag": "ISCAL",
+"title": "Ischemia in anterolateral leads",
+"statements": [
+"ischemic in anterolateral leads",
+"sinus rhythm"
+],
+"codes": [
+"ISCAL",
+"SR"
+]
+},
+{
+"id": "ptbxl-03181",
+"tag": "ISCAL",
+"title": "Ischemia in anterolateral leads",
+"statements": [
+"ischemic in anterolateral leads",
+"sinus rhythm"
+],
+"codes": [
+"ISCAL",
+"SR"
+]
+},
+{
+"id": "ptbxl-02062",
+"tag": "ISCAN",
+"title": "Ischemia in anterior leads",
+"statements": [
+"anteroseptal myocardial infarction",
+"ischemic in anterior leads"
+],
+"codes": [
+"ASMI",
+"ISCAN"
+]
+},
+{
+"id": "ptbxl-02525",
+"tag": "ISCAN",
+"title": "Ischemia in anterior leads",
+"statements": [
+"inferior myocardial infarction",
+"ischemic in anterior leads"
+],
+"codes": [
+"IMI",
+"ISCAN"
+]
+},
+{
+"id": "ptbxl-05407",
+"tag": "ISCAN",
+"title": "Ischemia in anterior leads",
+"statements": [
+"ischemic in anterior leads",
+"incomplete right bundle branch block",
+"atrial fibrillation"
+],
+"codes": [
+"ISCAN",
+"IRBBB",
+"AFIB"
+]
+},
+{
+"id": "ptbxl-08238",
+"tag": "ISCAN",
+"title": "Ischemia in anterior leads",
+"statements": [
+"left anterior fascicular block",
+"ischemic in anterior leads",
+"sinus rhythm"
+],
+"codes": [
+"LAFB",
+"ISCAN",
+"SR"
+]
+},
+{
+"id": "ptbxl-09935",
+"tag": "ISCAN",
+"title": "Ischemia in anterior leads",
+"statements": [
+"ischemic in anterolateral leads",
+"ischemic in anterior leads",
+"sinus rhythm"
+],
+"codes": [
+"ISCAL",
+"ISCAN",
+"SR"
+]
+},
+{
+"id": "ptbxl-10852",
+"tag": "ISCAN",
+"title": "Ischemia in anterior leads",
+"statements": [
+"anterolateral myocardial infarction",
+"anteroseptal myocardial infarction",
+"ischemic in anterior leads"
+],
+"codes": [
+"ALMI",
+"ASMI",
+"ISCAN"
+]
+},
+{
+"id": "ptbxl-00320",
+"tag": "LNGQT",
+"title": "Long QT",
+"statements": [
+"long QT-interval",
+"sinus rhythm"
+],
+"codes": [
+"LNGQT",
+"SR"
+]
+},
+{
+"id": "ptbxl-09894",
+"tag": "LNGQT",
+"title": "Long QT",
+"statements": [
+"long QT-interval",
+"sinus rhythm"
+],
+"codes": [
+"LNGQT",
+"SR"
+]
+},
+{
+"id": "ptbxl-10109",
+"tag": "LNGQT",
+"title": "Long QT",
+"statements": [
+"long QT-interval",
+"electrolytic disturbance or drug (former EDIS)"
+],
+"codes": [
+"LNGQT",
+"EL"
+]
+},
+{
+"id": "ptbxl-11916",
+"tag": "LNGQT",
+"title": "Long QT",
+"statements": [
+"long QT-interval",
+"sinus rhythm"
+],
+"codes": [
+"LNGQT",
+"SR"
+]
+},
+{
+"id": "ptbxl-13838",
+"tag": "LNGQT",
+"title": "Long QT",
+"statements": [
+"long QT-interval",
+"sinus rhythm"
+],
+"codes": [
+"LNGQT",
+"SR"
+]
+},
+{
+"id": "ptbxl-14054",
+"tag": "LNGQT",
+"title": "Long QT",
+"statements": [
+"ischemic in anterolateral leads",
+"long QT-interval"
+],
+"codes": [
+"ISCAL",
+"LNGQT"
+]
+}
+]
+}
