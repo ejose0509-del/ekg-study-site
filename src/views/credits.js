@@ -14,10 +14,11 @@ export default async function (root) {
     h('h2', {}, 'Anatomy and art'),
     h('ul', { class: 'credits' },
       li('BodyParts3D', 'The Database Center for Life Science (Japan). Skin, ribs, costal cartilages, sternum, clavicles, scapulae and muscles used for the 3D patient and for measuring every electrode position.', 'https://dbarchive.biosciencedbc.jp/en/bodyparts3d/', 'CC BY 4.0'),
+      li('MakeHuman', 'MakeHuman community. Base body, macro shape targets and photographed skin textures for the male and female patients and the age outlines.', 'https://static.makehumancommunity.org/', 'CC0'),
       li('Servier Medical Art', 'Servier. Heart and conduction-system illustrations (upscaled for sharper display).', 'https://smart.servier.com', 'CC BY 4.0'),
       ),
     h('h2', {}, 'How electrode positions were measured'),
-    h('p', {}, 'V1 and V2 sit in the 4th intercostal space at the sternal borders, found between the real 4th and 5th costal cartilages. V4 sits in the 5th intercostal space on the midclavicular line, taken from the measured midpoint of the clavicle. V5 and V6 are level with V4 on the anterior and midaxillary lines, found from the pectoralis major and teres major folds. The angle of Louis is the measured joint between the manubrium and the sternum. Limb leads are measured from the radius, ulna and tibia.'),
+    h('p', {}, 'The BodyParts3D ribcage, sternum, clavicles, chest muscles and heart are fitted inside each MakeHuman body slice by slice, keeping the measured soft-tissue depth between ribs and skin. V1 and V2 sit in the 4th intercostal space at the sternal borders, between the real 4th and 5th costal cartilages. V4 sits in the 5th intercostal space on the midclavicular line, from the measured midpoint of the clavicle. V5 and V6 are level with V4 on the anterior and midaxillary lines. The angle of Louis is the measured joint between the manubrium and the sternum. Limb electrodes are placed from the body’s wrist, elbow, ankle and knee joints. On the female patient, V3–V6 are projected onto the chest wall under the lifted breast.'),
     h('h2', {}, 'Study tools'),
     h('p', {}, 'Built for practice for the NHA Certified EKG Technician (CET) exam. This site is not affiliated with or endorsed by NHA. Flashcard text and quiz questions are original.')));
 }

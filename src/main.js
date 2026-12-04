@@ -10,6 +10,7 @@ const routes = {
   cards: () => import('./views/flashcards.js'),
   leaderboard: () => import('./views/leaderboard.js'),
   credits: () => import('./views/credits.js'),
+  guide: () => import('./views/guide.js'),
   reset: () => import('./views/reset.js'),
 };
 const NAV = [
@@ -28,6 +29,7 @@ function shell(route) {
   const rail = h('nav', { class: 'rail', 'aria-label': 'Main' },
     h('a', { class: 'brand', href: '#/', html: `${logo}<span>EKG Study</span>` }),
     NAV.map(([r, l, i]) => link(r, l, i, 'nav-link')),
+    link('guide', 'Placement guide', icons.guide, 'nav-link'),
     link('credits', 'Sources', icons.info, 'nav-link'),
     h('div', { class: 'rail-foot' },
       h('div', { class: 'who' }, h('strong', {}, p.display_name), dayBadge(p.class_day)),
